@@ -7327,5 +7327,152 @@
     "title": "07 — PyTorch Training",
     "section": "Additional reference",
     "text": "Additional reference\nPyTorch tutorials on datasets and data loaders, the training loop, and saving and loading models:\nhttps://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html\nhttps://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html\nhttps://docs.pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html\nWhen training gives strange results, check the basics first: the shapes and the value ranges of a batch, the loss before training (about \\(\\log 10\\) for 10 classes), and whether the model can overfit one batch."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#learning-objectives",
+    "href": "lectures/17_neural_networks.html#learning-objectives",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lecture, you should be able to:\n\nExplain learned vs. hand-engineered features, and describe a neuron: weighted sum, bias and activation.\nClassify points with a perceptron, compare it with an SVM, and explain why networks need nonlinear activations.\nRead an MLP diagram, compute a forward pass, and turn the outputs into probabilities with softmax.\nDefine the squared-error and cross-entropy losses, and explain training as minimizing the loss.\nExplain gradient descent, the learning rate, and how backpropagation (autodiff) computes the gradients.\nExplain SGD, momentum and Adam, and train an MLP on FashionMNIST in PyTorch.\nPrepare data and networks for training: augmentation, standardization, initialization, batch normalization.\nDebug and tune training: overfit one mini-batch, find the learning rate, use a schedule, read loss curves.\nReduce overfitting (early stopping, weight decay, dropout), tune hyperparameters, and monitor training with TensorBoard."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#the-training-recipe",
+    "href": "lectures/17_neural_networks.html#the-training-recipe",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "The Training Recipe",
+    "text": "The Training Recipe\n\n\n\n\n\n\n\nTraining Recipe\n\n\n\nPrepare the data: split into training, validation and test sets; augment the training images; standardize the inputs.\nStart simple: a small, standard network (good initialization; batch norm if deep) and optimizer; get the whole pipeline running end to end.\nSanity checks: let the network overfit a few simple examples.\nFind the learning rate: short runs, coarse to fine; then add a schedule.\nTrain and watch the curves: training and validation loss over time.\nIf it underfits: a larger network, longer training, a better learning rate.\nIf it overfits: early stopping, regularization (weight decay, dropout), more data or augmentation.\nTune hyperparameters on the validation set; evaluate on the test set once, at the end."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#data-augmentation",
+    "href": "lectures/17_neural_networks.html#data-augmentation",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Data Augmentation",
+    "text": "Data Augmentation\n\n\n\nAugmentation makes new training data for free.\nImage augmentation examples: flips, crops, rotations, color changes.\nAugmentation can help the network learn invariances: it should recognize a person even if she is mirrored, rotated, or in a different lighting.\nUse augmentations that make sense for the task: a mirrored person is still a person; but a flipped “b” is a “d”.\nPyTorch: torchvision.transforms.v2."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#augmentation-on-fashionmnist",
+    "href": "lectures/17_neural_networks.html#augmentation-on-fashionmnist",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Augmentation on FashionMNIST",
+    "text": "Augmentation on FashionMNIST\n\n\n\nTraining images shifted randomly by up to 2 pixels (new shifts in every epoch).\nShifted test images (2 pixels): 55.0% → 84.2%.\nOriginal test images: 88.2% → 86.1%. Drop is because the MLP has to learn every shifted version of each pattern separately."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#input-standardization",
+    "href": "lectures/17_neural_networks.html#input-standardization",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Input Standardization",
+    "text": "Input Standardization\n\n\n\nStandardize every input with the training-set mean \\(\\mu\\) and standard deviation \\(\\sigma\\):\n\n\\[\n\\bbox[border: 2px solid #c53030; padding: 2px 6px]{x' = \\frac{x - \\mu}{\\sigma}}\\;\\;{\\color{#c53030}{\\textbf{standardization}}}\n\\]\n\nFashionMNIST example:\n\nRed line: Original pixels (0-255). Large inputs give large weighted sums and gradients, so the steps are unstable.\nOrange line: pixels normalized to 0-1.\nGreen line: 0-1 pixels with \\(\\mu\\) = 0.29, \\(\\sigma\\) = 0.35 standardization.\n\nUse the same \\(\\mu\\), \\(\\sigma\\) for validation and test images. Color images: one \\(\\mu\\), \\(\\sigma\\) per channel."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#weight-initialization",
+    "href": "lectures/17_neural_networks.html#weight-initialization",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Weight Initialization",
+    "text": "Weight Initialization\n\n\n\nWeights start random, from a normal distribution \\(\\mathcal{N}(0, s^2)\\): mean 0, standard deviation \\(s\\). Their scale \\(s\\) matters: every layer multiplies the signal.\nToo small: activations (the neurons’ outputs) shrink toward 0 layer by layer (so do the gradients).\nToo large: activations grow and explode.\nHe initialization (for ReLU), with \\(n_{\\mathrm{in}}\\) inputs per neuron:\n\n\\[\n\\bbox[border: 2px solid #c53030; padding: 2px 6px]{w \\sim \\mathcal{N}\\!\\left(0, \\tfrac{2}{n_{\\mathrm{in}}}\\right)}\\;\\;{\\color{#c53030}{\\textbf{He init}}}\n\\]\n\nPyTorch’s default is also scaled by \\(n_{\\mathrm{in}}\\), but a bit smaller: fine for a few layers."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#batch-normalization",
+    "href": "lectures/17_neural_networks.html#batch-normalization",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Batch Normalization",
+    "text": "Batch Normalization\n\n\n\n\nBatch normalization does for every hidden layer what standardization does for the inputs.\nWhy: during training, the weights of earlier layers change, so the scale of each layer’s inputs keeps shifting.\nFor each neuron, over the mini-batch: standardize \\(z\\) with the batch mean \\(\\mu_B\\) and standard deviation \\(\\sigma_B\\); then scale and shift with learned \\(\\gamma\\), \\(\\beta\\), so the network can still choose the best scale:\n\n\\[\n\\bbox[border: 2px solid #c53030; padding: 2px 6px]{\\hat z = \\frac{z - \\mu_B}{\\sigma_B}, \\quad \\tilde z = \\gamma\\, \\hat z + \\beta}\\;\\;{\\color{#c53030}{\\begin{array}{l}\\textbf{batch}\\\\ \\textbf{norm}\\end{array}}}\n\\]\n\nKeeps every layer’s activations well scaled: deeper networks train, larger \\(\\eta\\) works, less sensitive to initialization.\nTest: uses running averages of \\(\\mu_B\\), \\(\\sigma_B\\) from training (model.eval()).\nnn.BatchNorm1d(n) after a linear layer, before the ReLU (BatchNorm2d for images)."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#sanity-checks",
+    "href": "lectures/17_neural_networks.html#sanity-checks",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Sanity Checks",
+    "text": "Sanity Checks\n\n\n\nBefore a long run, train on a single mini-batch until it overfits: this quick test catches most bugs.\nFashionMNIST example: the network should memorize 64 images (loss near 0). If it can’t, there is a bug in the model, the loss, or the training loop.\nExample bug: softmax applied twice (the cross-entropy loss already includes it). The loss stalls far above 0.\nTypical bugs: images and labels misaligned, forgetting zero_grad, the loss applied to the wrong outputs."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#finding-the-learning-rate",
+    "href": "lectures/17_neural_networks.html#finding-the-learning-rate",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Finding the Learning Rate",
+    "text": "Finding the Learning Rate\n\n\n\nCoarse to fine: short runs with values spaced by factors of 3–10; then search more finely around the best.\nJudge on the validation loss.\nToo small: slow progress.\nToo large: the loss blows up; stop a run once it is above 3× the initial loss.\nAdam: \\(\\eta = 10^{-3}\\) (its default) is a common first guess; it is also the best value here."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#learning-rate-schedules",
+    "href": "lectures/17_neural_networks.html#learning-rate-schedules",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Learning-Rate Schedules",
+    "text": "Learning-Rate Schedules\n\n\n\nLarge steps early make fast progress; small steps late settle into the minimum.\nAdam adapts the step size per weight, but \\(\\eta\\) itself stays fixed: a schedule still helps.\nStep decay: multiply \\(\\eta\\) by 0.1 at a few fixed points.\nCosine decay: \\(\\eta\\) decreases smoothly to 0 over \\(T\\) steps:\n\n\\[\n\\eta_t = \\eta_0 \\cdot \\tfrac{1}{2}\\left(1 + \\cos \\tfrac{\\pi t}{T}\\right)\n\\]\n\nPyTorch: torch.optim.lr_scheduler; call scheduler.step() after optimizer.step()."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#reading-loss-curves",
+    "href": "lectures/17_neural_networks.html#reading-loss-curves",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Reading Loss Curves",
+    "text": "Reading Loss Curves\n\n\n\nPlot the training and validation loss after every epoch.\nToo small \\(\\eta\\): slow, almost straight decrease.\nToo large \\(\\eta\\): quick drop, then stuck at a high, noisy level.\nGood: both drop quickly and level off.\nOverfitting: training loss keeps falling, validation loss rises."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#overfitting-and-early-stopping",
+    "href": "lectures/17_neural_networks.html#overfitting-and-early-stopping",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Overfitting and Early Stopping",
+    "text": "Overfitting and Early Stopping\n\n\n\nEarly stopping: to prevent overfitting; keep the weights from the epoch with the lowest validation loss; stop when it has not improved for a few epochs (patience).\nFashionMNIST example: best weights attained at epoch 9 (test loss = 0.59, validation loss = 0.57)."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#regularization-weight-decay",
+    "href": "lectures/17_neural_networks.html#regularization-weight-decay",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Regularization: Weight Decay",
+    "text": "Regularization: Weight Decay\n\n\n\nPenalize large weights: add \\(\\frac{\\lambda}{2} \\sum w^2\\) to the loss. The update becomes\n\n\\[\n\\bbox[border: 2px solid #c53030; padding: 2px 6px]{\\theta \\leftarrow \\theta - \\eta \\left(\\nabla_\\theta L + \\lambda\\, \\theta\\right)}\\;\\;{\\color{#c53030}{\\begin{array}{l}\\textbf{weight}\\\\ \\textbf{decay}\\end{array}}}\n\\]\n\nEvery step shrinks the weights a little; a weight stays large only if it lowers the loss.\nSmaller weights give smoother functions and less overfitting. Too large \\(\\lambda\\) underfits.\nPyTorch: weight_decay= in the optimizer (AdamW for Adam)."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#regularization-dropout",
+    "href": "lectures/17_neural_networks.html#regularization-dropout",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Regularization: Dropout",
+    "text": "Regularization: Dropout\n\n\n\nTraining: at every step, set each hidden neuron to 0 with probability \\(p\\) (e.g., 0.5); a new random set each step.\nThe network cannot rely on any single neuron, so it learns redundant, more robust features. It is like training many thinner networks and averaging them.\nTest: use all neurons. (PyTorch scales the kept outputs by \\(\\frac{1}{1-p}\\) during training, so the sums match.)\nnn.Dropout(p); model.train() turns it on, model.eval() turns it off.\n\n\n\n\n\n  \n  \n    Restart\n    Play"
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#regularization-compared",
+    "href": "lectures/17_neural_networks.html#regularization-compared",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Regularization Compared",
+    "text": "Regularization Compared\n\n\n\n1,000 training images, 60 epochs. Without regularization, the validation loss rises after a few epochs.\nEach regularizer slows the overfitting; they can be combined.\nRegularization raises the training loss: the network can no longer memorize the training images.\nRegularization helps, but more data helps most: best validation accuracy 82% here, 88% with all 50,000 images."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#choosing-hyperparameters",
+    "href": "lectures/17_neural_networks.html#choosing-hyperparameters",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Choosing Hyperparameters",
+    "text": "Choosing Hyperparameters\n\n\n\nHyperparameters: \\(\\eta\\), batch size, weight decay \\(\\lambda\\), dropout \\(p\\), number of layers and neurons, epochs.\nChoose them on the validation set; use the test set once, at the end.\nSearch \\(\\eta\\) and \\(\\lambda\\) on a log scale.\nRandom search beats a grid: with the same number of runs, it tries more distinct values of each hyperparameter.\nCoarse to fine: short runs over wide ranges, then longer runs near the best."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#monitoring-training-with-tensorboard",
+    "href": "lectures/17_neural_networks.html#monitoring-training-with-tensorboard",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Monitoring Training with TensorBoard",
+    "text": "Monitoring Training with TensorBoard\n\n\n\nTensorBoard is a visualization and debugging toolkit that runs locally in a web browser.\nLog the losses and accuracies during training; watch them live in the browser and compare runs.\n\n\n\nwriter = SummaryWriter(\"runs/mlp\")\nfor epoch in range(15):\n    ...                   # training\n    writer.add_scalar(\"loss/val\",\n                      val_loss, epoch)\nwriter.close()\n\n\n\nThen run tensorboard --logdir runs.\nRight: our MLP without (light blue) and with regularization (dark). Without it, the validation loss rises after a few epochs."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#train-in-code",
+    "href": "lectures/17_neural_networks.html#train-in-code",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Training in Practice in Code",
+    "text": "Training in Practice in Code\n\n\n\n\nStandardize with the training-set \\(\\mu\\), \\(\\sigma\\).\nnn.Dropout after each hidden layer.\nAdamW: Adam with weight decay.\nCosine schedule: scheduler.step() after every step.\nmodel.train() / model.eval(): dropout (and batch norm) behave differently.\nEarly stopping: keep the weights with the lowest validation loss.\n\n\n\n\nmean, std = X_train.mean(), X_train.std()     # training set only\nmodel = nn.Sequential(nn.Flatten(),\n    nn.Linear(784, 256), nn.ReLU(), nn.Dropout(0.2),\n    nn.Linear(256, 128), nn.ReLU(), nn.Dropout(0.2),\n    nn.Linear(128, 10))\noptimizer = torch.optim.AdamW(model.parameters(), lr=1e-3,\n                              weight_decay=0.01)\nscheduler = torch.optim.lr_scheduler.CosineAnnealingLR(\n    optimizer, 15 * len(train_loader))\n\nbest_loss = float(\"inf\")\nfor epoch in range(15):\n    model.train()                             # dropout on\n    for images, labels in train_loader:\n        loss = loss_fn(model((images - mean) / std), labels)\n        optimizer.zero_grad()\n        loss.backward()\n        optimizer.step()\n        scheduler.step()\n    model.eval()                              # dropout off\n    with torch.no_grad():\n        val_loss = loss_fn(model((X_val - mean) / std), y_val)\n    if val_loss &lt; best_loss:                  # early stopping\n        best_loss, best = val_loss, copy.deepcopy(model.state_dict())\nmodel.load_state_dict(best)"
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#train-full-code",
+    "href": "lectures/17_neural_networks.html#train-full-code",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Training in Practice: Full Code",
+    "text": "Training in Practice: Full Code\n\n\n\nimport copy\nimport gzip\nimport time\nfrom pathlib import Path\n\nimport numpy as np\nimport torch\nfrom torch import nn\nfrom torch.utils.data import DataLoader, TensorDataset\nfrom torch.utils.tensorboard import SummaryWriter\n\ntorch.manual_seed(0)\ndata_dir = Path(\"assets/datasets/fashion_mnist\")\n\n# 1. Data: the same 50,000 / 10,000 / 10,000 split. Standardized with the training-set mean and std.\ndef read_idx(name, offset):\n    with gzip.open(data_dir / name) as f:\n        return np.frombuffer(f.read(), np.uint8, offset=offset)\n\ndef images(name):\n    return torch.tensor(read_idx(name, 16).reshape(-1, 28, 28) / 255, dtype=torch.float32)\n\ndef labels(name):\n    return torch.tensor(read_idx(name, 8), dtype=torch.long)\n\nX, y = images(\"train-images-idx3-ubyte.gz\"), labels(\"train-labels-idx1-ubyte.gz\")\nX_test, y_test = images(\"t10k-images-idx3-ubyte.gz\"), labels(\"t10k-labels-idx1-ubyte.gz\")\nX_train, y_train, X_val, y_val = X[:50000], y[:50000], X[50000:], y[50000:]\nmean, std = X_train.mean(), X_train.std()\nX_train, X_val, X_test = (X_train - mean) / std, (X_val - mean) / std, (X_test - mean) / std\ntrain_loader = DataLoader(TensorDataset(X_train, y_train), batch_size=64, shuffle=True)\n\n# 2. The MLP with dropout; AdamW (weight decay) and a cosine learning-rate schedule.\nepochs = 15\nmodel = nn.Sequential(nn.Flatten(),\n                      nn.Linear(784, 256), nn.ReLU(), nn.Dropout(0.2),\n                      nn.Linear(256, 128), nn.ReLU(), nn.Dropout(0.2),\n                      nn.Linear(128, 10))\nloss_fn = nn.CrossEntropyLoss()\noptimizer = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=0.01)\nscheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, epochs * len(train_loader))\nwriter = SummaryWriter(\"runs/mlp_regularized\")\n\ndef evaluate(images, labels):\n    model.eval()                                     # dropout off\n    with torch.no_grad():\n        out = model(images)\n    return loss_fn(out, labels).item(), (out.argmax(1) == labels).float().mean().item()\n\n# 3. Training, logged to TensorBoard; early stopping keeps the weights with the lowest validation loss.\nbest_loss, best_state = float(\"inf\"), None\nt0 = time.perf_counter()\nfor epoch in range(epochs):\n    model.train()                                    # dropout on\n    total = 0.0\n    for images, labels in train_loader:\n        loss = loss_fn(model(images), labels)\n        optimizer.zero_grad()\n        loss.backward()\n        optimizer.step()\n        scheduler.step()\n        total += loss.item() * len(labels)\n    val_loss, val_acc = evaluate(X_val, y_val)\n    writer.add_scalar(\"loss/train\", total / len(X_train), epoch)\n    writer.add_scalar(\"loss/val\", val_loss, epoch)\n    writer.add_scalar(\"accuracy/val\", val_acc, epoch)\n    print(f\"epoch {epoch + 1}: validation loss {val_loss:.3f}, accuracy {100 * val_acc:.1f}%\")\n    if val_loss &lt; best_loss:\n        best_loss, best_state = val_loss, copy.deepcopy(model.state_dict())\ntrain_time = time.perf_counter() - t0\nwriter.close()\n\n# 4. Test, with the best weights.\nmodel.load_state_dict(best_state)\ntest_loss, test_acc = evaluate(X_test, y_test)\nprint(f\"test accuracy: {100 * test_acc:.1f}%, training time: {train_time:.1f} s\")"
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#our-fashionmnist-benchmark-regularized-mlp",
+    "href": "lectures/17_neural_networks.html#our-fashionmnist-benchmark-regularized-mlp",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Our FashionMNIST Benchmark: Regularized MLP",
+    "text": "Our FashionMNIST Benchmark: Regularized MLP\n\n\n\n\n\n\n\n\n\n\n\nMethod\nInput\nTest accuracy\nTraining time\nTime per image\nModel size\n\n\n\n\nKNN (\\(k\\) = 6)\n784 pixels\n85.0%\nnone\n5.5 ms\n157 MB\n\n\nKNN (\\(k\\) = 6)\n50 PCA features\n85.6%\nPCA only\n0.3 ms\n10 MB\n\n\nSVM (RBF)\n50 PCA features\n88.8%\n15.4 s\n0.2 ms\n3.1 MB\n\n\nMLP\n784 pixels\n88.2%\n16.6 s\n&lt; 0.1 ms\n0.9 MB\n\n\nRegularized MLP\n784 pixels\n89.5%\n29.1 s\n&lt; 0.1 ms\n0.9 MB\n\n\n\n\nStandardized inputs, dropout, weight decay, cosine schedule, early stopping: +1.3 points over the MLP, +0.7 over the SVM. Still sensitive to shifts: 61.2% on test images shifted by 2 pixels."
+  },
+  {
+    "objectID": "lectures/17_neural_networks.html#key-takeaways",
+    "href": "lectures/17_neural_networks.html#key-takeaways",
+    "title": "Lecture 17 — Neural Networks and Training",
+    "section": "Key Takeaways",
+    "text": "Key Takeaways\n\nNeural networks learn the features and the classifier together, from data.\nA neuron computes \\(y = \\varphi(\\mathbf{w} \\cdot \\mathbf{x} + b)\\). Without a nonlinear activation (ReLU by default), stacked layers collapse into one linear layer.\nAn MLP stacks fully connected layers; softmax turns the outputs \\(z_i\\) into probabilities \\(p_i\\).\nLoss: squared error (regression) or cross-entropy \\(L = -\\log p_{y_t}\\) (classification). Training minimizes it.\nGradient descent \\(\\theta \\leftarrow \\theta - \\eta\\,\\nabla_\\theta L\\); backpropagation (loss.backward()) computes all gradients in about one forward pass.\nSGD uses mini-batches: noisy but cheap. Adam is a robust default; a learning-rate schedule still helps.\nKeep values well scaled: standardize the inputs, use He initialization, add batch norm in deeper networks.\nBefore a long run, overfit one mini-batch; then watch the training and validation loss.\nOverfitting: early stopping, weight decay, dropout, more data or augmentation. Tune on the validation set; test once.\nAn MLP sees pixels at fixed positions, so it is sensitive to image shifts."
   }
 ]
