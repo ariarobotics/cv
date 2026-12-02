@@ -2706,7 +2706,7 @@
     "href": "syllabus.html#final-grade",
     "title": "Computer Vision — Fall 2026",
     "section": "Final Grade",
-    "text": "Final Grade\nThe regular course grade consists of:\n\n\n\nComponent\nPoints\n\n\n\n\nHomework\n60\n\n\nExams\n40\n\n\nTotal\n100\n\n\n\nBonus points are then added to the final grade:\n\\[\n\\text{Amended Final Grade}\n=\n\\text{Final Grade}\n+\n\\text{Bonus Points}\n\\]\nA maximum of 10 bonus points may be added. Any amended grade above 100 points will be capped at 100.\n\nGrading Rubric\n\n\n\nAmended Final Grade\nLetter Grade\n\n\n\n\n93–100\nA\n\n\n90–&lt;93\nA−\n\n\n87–&lt;90\nB+\n\n\n83–&lt;87\nB\n\n\n80–&lt;83\nB−\n\n\n77–&lt;80\nC+\n\n\n73–&lt;77\nC\n\n\n70–&lt;73\nC−\n\n\n67–&lt;70\nD+\n\n\n63–&lt;67\nD\n\n\n60–&lt;63\nD−\n\n\n&lt;60\nF"
+    "text": "Final Grade\nThe regular course grade consists of:\n\n\n\nComponent\nPoints\n\n\n\n\nHomework\n60\n\n\nExams\n40\n\n\nTotal\n100\n\n\n\nBonus points are then added to the final grade:\n\\[\n\\text{Amended Final Grade}\n=\n\\text{Final Grade}\n+\n\\text{Bonus Points}\n\\]\nA maximum of 10 bonus points may be added. Any amended grade above 100 points will be capped at 100.\nYou can estimate your final grade with the final grade calculator.\n\nGrading Rubric\n\n\n\nAmended Final Grade\nLetter Grade\n\n\n\n\n93–100\nA\n\n\n90–&lt;93\nA−\n\n\n87–&lt;90\nB+\n\n\n83–&lt;87\nB\n\n\n80–&lt;83\nB−\n\n\n77–&lt;80\nC+\n\n\n73–&lt;77\nC\n\n\n70–&lt;73\nC−\n\n\n67–&lt;70\nD+\n\n\n63–&lt;67\nD\n\n\n60–&lt;63\nD−\n\n\n&lt;60\nF"
   },
   {
     "objectID": "syllabus.html#logistics",
@@ -7803,5 +7803,40 @@
     "title": "Homework 12: Digit Recognition",
     "section": "Submission",
     "text": "Submission\nSubmit hw12.py, mlp.pt, and cnn.pt. Upload them together, or upload one ZIP file that contains them. Do not submit the evaluator, support file, data, or results.\nYou have five Gradescope submissions. Submissions 6 and later receive zero for that submission; earlier submissions remain unchanged. Gradescope autograder failures do not count, while errors in your code do.\nThe regular course late policy allows submission for one additional week, with a 20% penalty. Work submitted after that period receives zero. The autograder reports the raw score before any late penalty."
+  },
+  {
+    "objectID": "code/grade_calculator/index.html",
+    "href": "code/grade_calculator/index.html",
+    "title": "Final Grade Calculator",
+    "section": "",
+    "text": "Canvas cannot add bonus points to the final grade correctly, so the total Canvas shows is not your final grade. Use this calculator to estimate your final grade with the grading policy in the syllabus."
+  },
+  {
+    "objectID": "code/grade_calculator/index.html#run-the-calculator",
+    "href": "code/grade_calculator/index.html#run-the-calculator",
+    "title": "Final Grade Calculator",
+    "section": "Run the Calculator",
+    "text": "Run the Calculator\n\nDownload cv_grade_calculator.py and save it in a folder of your choice.\nOpen a terminal in that folder and run:\n\nconda activate cv\npython cv_grade_calculator.py\nA window opens where you enter your grades. Results update as you type."
+  },
+  {
+    "objectID": "code/grade_calculator/index.html#enter-your-grades",
+    "href": "code/grade_calculator/index.html#enter-your-grades",
+    "title": "Final Grade Calculator",
+    "section": "Enter Your Grades",
+    "text": "Enter Your Grades\n\nHomework and exams: Enter the scores shown on Canvas. Homework scores on Canvas do not include late penalties.\nLate: For late homework, select how many weeks late you submitted it (e.g., 1 week means up to one week after the deadline).\nBonus points: Enter the bonus points shown on Canvas.\nBlank entries count as zero. To estimate your grade before everything is graded, enter the scores you expect.\n\nYour entries are saved to my_grades.csv in the same folder and loaded again the next time you run the calculator."
+  },
+  {
+    "objectID": "code/grade_calculator/index.html#how-your-grade-is-computed",
+    "href": "code/grade_calculator/index.html#how-your-grade-is-computed",
+    "title": "Final Grade Calculator",
+    "section": "How Your Grade Is Computed",
+    "text": "How Your Grade Is Computed\n\nEach week late reduces a homework score by 20%: up to 1 week late keeps 80% of the score, 2 weeks 60%, 3 weeks 40%, and 4 weeks 20%.\nThe lowest homework score is dropped, and the remaining 11 (55 points) are scaled to 60 points.\nThe lowest exam score is dropped, and the remaining 3 (30 points) are scaled to 40 points.\nBonus points (at most 10) are added. An amended final grade above 100 is capped at 100.\nThe letter grade uses the amended final grade rounded to the nearest whole number (0.5 rounds up) and the rubric in the syllabus."
+  },
+  {
+    "objectID": "code/grade_calculator/index.html#if-the-window-does-not-open",
+    "href": "code/grade_calculator/index.html#if-the-window-does-not-open",
+    "title": "Final Grade Calculator",
+    "section": "If the Window Does Not Open",
+    "text": "If the Window Does Not Open\nOn systems without a display (e.g., WSL on Windows 10), use text mode:\npython cv_grade_calculator.py --no-gui\nThe first run creates my_grades.csv. Open it in a text editor or spreadsheet, fill in the score column (and weeks_late for late homework), save it, and run the command again."
   }
 ]
