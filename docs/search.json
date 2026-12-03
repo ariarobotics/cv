@@ -7866,5 +7866,12 @@
     "title": "Lecture 18 — Convolutional Neural Networks and Transfer Learning",
     "section": "Input Gradient",
     "text": "Input Gradient\n\n\n\nInput gradient \\(\\partial z_c / \\partial I\\): for each pixel, how much the class score \\(z_c\\) changes if that pixel changes slightly.\nBackpropagation, as in training, but with respect to the pixels instead of the weights: one backward pass.\nWhite: the pixels that change the score most. Mostly on the object, but noisy.\nIts sign tells which way to change each pixel to raise or lower a score."
+  },
+  {
+    "objectID": "lectures/18_cnn.html#key-takeaways",
+    "href": "lectures/18_cnn.html#key-takeaways",
+    "title": "Lecture 18 — Convolutional Neural Networks and Transfer Learning",
+    "section": "Key Takeaways",
+    "text": "Key Takeaways\n\nA convolution layer slides a learned kernel over the image. Weight sharing makes it translation equivariant.\nEach kernel spans all input channels: \\(C_\\text{out}(k^2 C_\\text{in} + 1)\\) parameters, whatever the image size.\nStride and pooling shrink the maps; the receptive field grows with depth, from edges to larger patterns.\nA CNN: a conv backbone and a classifier head. Fewer parameters and more shift-robust than an MLP.\nResidual connections \\(\\mathbf{y} = \\varphi\\big(F(\\mathbf{x}) + \\mathbf{x}\\big)\\) make very deep networks trainable.\nTransfer learning: keep a pretrained backbone, replace the head. Feature extraction trains only the head; fine-tuning trains all layers with a small learning rate.\nEarly features are general, deep ones task-specific; the final features are an embedding for comparing images.\nGrad-CAM shows where the network looks. Adversarial examples: an invisible change can flip the prediction."
   }
 ]
