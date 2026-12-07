@@ -214,7 +214,7 @@
     "href": "lectures/index.html",
     "title": "Lectures",
     "section": "",
-    "text": "Lecture slides and supporting materials will be added here throughout the semester.\nEach lecture is available as an interactive presentation and as a PDF for downloading, printing, or taking notes.\n\n\n\n\n\n\n\n  \n    \n      Lecture 01 — Introduction to Computer Vision\n    \n\n    \n    Course overview, computer vision applications, and important course logistics.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 02 — Image Formation and Digital Images\n    \n\n    \n    Images as signals, sampling, sensor arrays, resolution, quantization, image arrays, color images, and basic Python image representation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 03 — Image Filtering\n    \n\n    \n    Local image filtering, correlation, convolution, Gaussian and Sobel filters, separability, template matching, and nonlinear median filtering.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 04 — Image Pyramids\n    \n\n    \n    Image downsampling, aliasing, anti-aliasing, Gaussian image pyramids, Laplacian image pyramids, and multiscale image representations.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 05 — Fourier Transform\n    \n\n    \n    Fourier series, spatial frequency, the discrete Fourier transform, frequency-domain visualization, filtering, convolution, and image sampling.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 06 — Edge Detection\n    \n\n    \n    Image edges, gradients, Gaussian derivatives, and Canny edge detection.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 07 — Feature Points\n    \n\n    \n    Feature detection, description, and matching; Harris corners and SIFT.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 08 — Hough Transform\n    \n\n    \n    Detecting lines and parametric shapes through voting in parameter space.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 09 — Color\n    \n\n    \n    Color perception, representation, and processing in computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 10 — Optical Flow\n    \n\n    \n    Estimating apparent motion between image frames.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 11 — Camera Geometry\n    \n\n    \n    Pinhole and lens cameras, perspective projection, homogeneous coordinates, transformations, and the camera matrix.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 12 — Camera Calibration\n    \n\n    \n    Camera calibration, intrinsic and extrinsic parameters, and lens distortion.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 13 — Two-View Geometry\n    \n\n    \n    Two-view geometry, epipolar constraints, and 3D reconstruction.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 14 — Stereo Vision\n    \n\n    \n    Stereo vision, disparity, and depth estimation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 15 — Machine Learning for Computer Vision\n    \n\n    \n    Machine learning foundations for computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 16 — Classical Object Detection\n    \n\n    \n    Classical object detection methods for computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 17 — Neural Networks and Training\n    \n\n    \n    Neural networks and training.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 18 — Convolutional Neural Networks and Transfer Learning\n    \n\n    \n    Convolutional neural networks and transfer learning.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n\nNo matching items"
+    "text": "Lecture slides and supporting materials will be added here throughout the semester.\nEach lecture is available as an interactive presentation and as a PDF for downloading, printing, or taking notes.\n\n\n\n\n\n\n\n  \n    \n      Lecture 01 — Introduction to Computer Vision\n    \n\n    \n    Course overview, computer vision applications, and important course logistics.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 02 — Image Formation and Digital Images\n    \n\n    \n    Images as signals, sampling, sensor arrays, resolution, quantization, image arrays, color images, and basic Python image representation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 03 — Image Filtering\n    \n\n    \n    Local image filtering, correlation, convolution, Gaussian and Sobel filters, separability, template matching, and nonlinear median filtering.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 04 — Image Pyramids\n    \n\n    \n    Image downsampling, aliasing, anti-aliasing, Gaussian image pyramids, Laplacian image pyramids, and multiscale image representations.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 05 — Fourier Transform\n    \n\n    \n    Fourier series, spatial frequency, the discrete Fourier transform, frequency-domain visualization, filtering, convolution, and image sampling.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 06 — Edge Detection\n    \n\n    \n    Image edges, gradients, Gaussian derivatives, and Canny edge detection.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 07 — Feature Points\n    \n\n    \n    Feature detection, description, and matching; Harris corners and SIFT.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 08 — Hough Transform\n    \n\n    \n    Detecting lines and parametric shapes through voting in parameter space.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 09 — Color\n    \n\n    \n    Color perception, representation, and processing in computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 10 — Optical Flow\n    \n\n    \n    Estimating apparent motion between image frames.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 11 — Camera Geometry\n    \n\n    \n    Pinhole and lens cameras, perspective projection, homogeneous coordinates, transformations, and the camera matrix.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 12 — Camera Calibration\n    \n\n    \n    Camera calibration, intrinsic and extrinsic parameters, and lens distortion.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 13 — Two-View Geometry\n    \n\n    \n    Two-view geometry, epipolar constraints, and 3D reconstruction.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 14 — Stereo Vision\n    \n\n    \n    Stereo vision, disparity, and depth estimation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 15 — Machine Learning for Computer Vision\n    \n\n    \n    Machine learning foundations for computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 16 — Classical Object Detection\n    \n\n    \n    Classical object detection methods for computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 17 — Neural Networks and Training\n    \n\n    \n    Neural networks and training.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 18 — Convolutional Neural Networks and Transfer Learning\n    \n\n    \n    Convolutional neural networks and transfer learning.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 19 — Detection and Semantic Segmentation\n    \n\n    \n    Object detection and semantic segmentation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n\nNo matching items"
   },
   {
     "objectID": "lectures/07_features.html#learning-objectives",
@@ -7873,5 +7873,236 @@
     "title": "Lecture 18 — Convolutional Neural Networks and Transfer Learning",
     "section": "Key Takeaways",
     "text": "Key Takeaways\n\nA convolution layer slides a learned kernel over the image. Weight sharing makes it translation equivariant.\nEach kernel spans all input channels: \\(C_\\text{out}(k^2 C_\\text{in} + 1)\\) parameters, whatever the image size.\nStride and pooling shrink the maps; the receptive field grows with depth, from edges to larger patterns.\nA CNN: a conv backbone and a classifier head. Fewer parameters and more shift-robust than an MLP.\nResidual connections \\(\\mathbf{y} = \\varphi\\big(F(\\mathbf{x}) + \\mathbf{x}\\big)\\) make very deep networks trainable.\nTransfer learning: keep a pretrained backbone, replace the head. Feature extraction trains only the head; fine-tuning trains all layers with a small learning rate.\nEarly features are general, deep ones task-specific; the final features are an embedding for comparing images.\nGrad-CAM shows where the network looks. Adversarial examples: an invisible change can flip the prediction."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#learning-objectives",
+    "href": "lectures/19_detection_segmentation.html#learning-objectives",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lecture, you should be able to:\n\nDescribe what a detector predicts (boxes, classes, scores), and how it is evaluated with AP and mAP.\nExplain why a CNN on sliding windows is impractical, and how region proposals (selective search) help.\nExplain R-CNN: a class and 4 box offsets for each proposal, and why it is slow.\nTurn a classifier into a class map, and explain how Fast R-CNN uses RoI pooling to run the CNN once.\nExplain how Faster R-CNN learns its proposals with anchors, and how one-stage detectors (YOLO, SSD) differ.\nRun pretrained detectors in PyTorch, and compare them with Dalal–Triggs and Viola–Jones.\nDefine semantic segmentation, its per-pixel loss and mIoU, and explain fully convolutional networks.\nExplain transposed convolution, encoder–decoder networks and U-Net, and train them in PyTorch.\nExplain instance segmentation with Mask R-CNN, and how it differs from semantic segmentation."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#one-backbone-different-heads",
+    "href": "lectures/19_detection_segmentation.html#one-backbone-different-heads",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "One Backbone, Different Heads",
+    "text": "One Backbone, Different Heads\n\n\n\nClassification: one label for the whole image.\nObject detection: a box and a class for every object.\nSemantic segmentation: a class for every pixel.\nInstance segmentation: a separate mask for every object.\nAll four start from the same pretrained backbone, the network that computes the features. Only the head changes."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#what-a-detector-predicts",
+    "href": "lectures/19_detection_segmentation.html#what-a-detector-predicts",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "What a Detector Predicts",
+    "text": "What a Detector Predicts\n\n\n\nFor every object in the image, a detector outputs:\n\na box \\((x_0, y_0, x_1, y_1)\\);\na class;\na score (its confidence).\n\nThe number of objects changes from image to image.\nAs in classical detection, it is evaluated with AP for each class, and mAP, the mean AP over the classes."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#sliding-windows-with-a-cnn",
+    "href": "lectures/19_detection_segmentation.html#sliding-windows-with-a-cnn",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Sliding Windows with a CNN?",
+    "text": "Sliding Windows with a CNN?\n\n\n\nIdea: the classical detector, with a CNN classifier in place of HOG + SVM. It would work: a CNN classifies windows far better.\nWindow size: the CNN’s input, 224 × 224 for ResNet-18 trained on ImageNet (Dalal–Triggs: 64 × 128, its HOG size). The pyramid handles objects of other sizes.\nNot practical: with the classical stride (8 pixels) and pyramid, this photo has 39,406 windows. At 13 ms each (ResNet-18 on this CPU), that is 9 minutes for one photo.\nOne shape only: tall people and wide cars need other window shapes, and each shape multiplies the count."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#region-proposals",
+    "href": "lectures/19_detection_segmentation.html#region-proposals",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Region Proposals",
+    "text": "Region Proposals\n\n\n\n\n\n\n\n\nSelective Search\n\n\n\nSplit the image into many small regions of similar color.\nRepeatedly merge the two most similar neighboring regions (color, texture, size), until one region is left.\nEvery region along the way gives a box.\n\n\n\n\n\nNo learning, no classes: just boxes that look like “one thing”. Here: 3,024 boxes of all shapes and sizes, in 0.9 s.\nFar fewer than the 39,406 windows. But the boxes fit the people only roughly: a typical person’s best box has an IoU of 0.48."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#r-cnn-2014",
+    "href": "lectures/19_detection_segmentation.html#r-cnn-2014",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "R-CNN (2014)",
+    "text": "R-CNN (2014)\n\n\n\n\n\n\n\n\n\n\nThe CNN looks only at the proposals, each cropped and warped to the CNN’s input size.\nFor each proposal, the CNN gives a class (or background) and 4 box offsets that move it onto the object.\nLast, drop the proposals classified as background, and remove duplicate boxes with NMS, for each class.\nStill one CNN pass per proposal: 3,024 passes, about 37 s for this photo on this CPU."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#box-offsets-supplementary",
+    "href": "lectures/19_detection_segmentation.html#box-offsets-supplementary",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Box Offsets (Supplementary)",
+    "text": "Box Offsets (Supplementary)\n\n\n\nA proposal fits its object only roughly. The head predicts 4 offsets that move it onto the object:\n\n\\[\n\\bbox[border: 2px solid #c53030; padding: 2px 6px]{\n\\begin{aligned}\nt_x &= (x - x_p)\\,/\\,w_p, & t_y &= (y - y_p)\\,/\\,h_p\\\\\nt_w &= \\log(w / w_p), & t_h &= \\log(h / h_p)\n\\end{aligned}}\n\\]\n\n\\((x, y)\\): the center, \\(w \\times h\\): the size; \\(p\\): the proposal.\nShifts are in units of the proposal’s size, and sizes are log ratios, so the same numbers work for small and large boxes.\nTraining adds a box loss to the class loss, only for proposals on an object:\n\n\\[\n\\bbox[border: 2px solid #c53030; padding: 2px 6px]{L = \\underbrace{-\\log p_{y_t}}_{\\text{class}} \\;+\\; \\lambda \\underbrace{\\textstyle\\sum_i |t_i - \\hat t_i|}_{\\text{box}}}\n\\]"
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#from-classification-to-a-class-map",
+    "href": "lectures/19_detection_segmentation.html#from-classification-to-a-class-map",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "From Classification to a Class Map",
+    "text": "From Classification to a Class Map\n\n\n\n  \n  \n    Restart\n    Play\n    \n    \n  \n\n\n\n\n\nClassification: average each feature map (global average pooling), then a linear layer: one score per class.\nClass map: the same linear layer at every location (a 1 × 1 conv): one score per class for each part of the photo."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#class-maps-from-resnet-18",
+    "href": "lectures/19_detection_segmentation.html#class-maps-from-resnet-18",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Class Maps from ResNet-18",
+    "text": "Class Maps from ResNet-18\n\n\n\nResNet-18 with this change, on a 448 × 448 photo: a 14 × 14 map for each of its 1,000 classes.\nEach location scores the part of the photo around it, like a classifier on a window that slides with a stride of 32 pixels.\nAll the windows share one forward pass.\nThe maps show where the dog and the cat are, but they are 32× coarser than the photo."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#fast-r-cnn-2015",
+    "href": "lectures/19_detection_segmentation.html#fast-r-cnn-2015",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Fast R-CNN (2015)",
+    "text": "Fast R-CNN (2015)\n\n\n\n\n\n\n\n\n\n\nRun the CNN once on the whole photo: its feature maps describe every part of it.\nRoI pooling (RoI: region of interest): the head needs a fixed-size input, but proposals come in all sizes. So each box is cut out of the maps (32× smaller) and max-pooled to 7 × 7: R-CNN’s warping, done on the maps.\nCNN once (0.1 s) + head on 3,024 crops (0.5 s), vs. 37 s for R-CNN. Selective search (0.9 s) is now the slow part."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#faster-r-cnn-2015",
+    "href": "lectures/19_detection_segmentation.html#faster-r-cnn-2015",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Faster R-CNN (2015)",
+    "text": "Faster R-CNN (2015)\n\n\n\n\n\n\n\n\n\n\nReplace selective search with a region proposal network (RPN): a small conv layer on the same feature maps.\nIt proposes up to 1,000 boxes. The rest is Fast R-CNN: RoI pooling, then the head.\nOne network, trained end to end: proposals, classes and boxes are all learned.\nTwo stages: propose, then classify each proposal. Here 0.3 s for the whole photo."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#anchors-how-the-rpn-proposes-boxes",
+    "href": "lectures/19_detection_segmentation.html#anchors-how-the-rpn-proposes-boxes",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Anchors: How the RPN Proposes Boxes",
+    "text": "Anchors: How the RPN Proposes Boxes\n\n\n\n\n\n\n\n\n\n\nLike a class map: at every location of the feature maps, the same 15 reference boxes (anchors): 5 sizes × 3 shapes. This photo has 32,205.\nFor every anchor, the RPN predicts an object score and 4 offsets that move it onto the object.\nTraining labels: an anchor that overlaps an object with IoU ≥ 0.7 is an object; below 0.3, background.\nThe highest-scoring moved anchors, after NMS, are the proposals."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#one-stage-detectors-yolo-2016",
+    "href": "lectures/19_detection_segmentation.html#one-stage-detectors-yolo-2016",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "One-Stage Detectors: YOLO (2016)",
+    "text": "One-Stage Detectors: YOLO (2016)\n\n\n\nOne stage: no second stage. One CNN pass predicts the class and the box directly, on a grid of locations.\nEach grid cell predicts a few boxes (4 numbers + a confidence each) and the class, for the objects whose center falls in it.\nOutput: an \\(S \\times S\\) grid, each cell with \\(B\\) boxes (5 numbers each) and \\(C\\) class scores.\nReal time; weaker on small objects and on crowds (one cell, few boxes).\nSSD (2016): the RPN’s anchors on several feature maps, but each anchor predicts a class instead of “object or not”. torchvision has no YOLO, so SSD is the one-stage detector we run."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#det-in-code",
+    "href": "lectures/19_detection_segmentation.html#det-in-code",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Pretrained Detectors in Code",
+    "text": "Pretrained Detectors in Code\n\n\n\n\ntorchvision’s detectors come pretrained on COCO (80 classes).\nInput: a list of images of any size, 3 × H × W with values 0–1. The model resizes and standardizes them itself.\nOutput, for each image: boxes, labels and scores, after NMS.\nOne-stage: SSDlite, an SSD with a small backbone. Change one line; the rest is the same.\nNew classes: replace the last layer and fine-tune on your own boxes.\n\n\n\n\nfrom torchvision.models import detection\n\nmodel = detection.fasterrcnn_mobilenet_v3_large_fpn(\n    weights=\"COCO_V1\")\n# One-stage, used the same way:\n# model = detection.ssdlite320_mobilenet_v3_large(\n#     weights=\"COCO_V1\")\nmodel.eval()\nW = detection.FasterRCNN_MobileNet_V3_Large_FPN_Weights\nnames = W.COCO_V1.meta[\"categories\"]     # class names\n\nx = torch.tensor(image / 255, dtype=torch.float32)\nx = x.permute(2, 0, 1)                   # 3 x H x W, 0-1\nwith torch.no_grad():\n    out = model([x])[0]                  # one per image\n\nkeep = out[\"scores\"] &gt; 0.5\nfor box, label, score in zip(out[\"boxes\"][keep],\n                             out[\"labels\"][keep],\n                             out[\"scores\"][keep]):\n    print(names[label], score, box)      # x0, y0, x1, y1"
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#det-full-code",
+    "href": "lectures/19_detection_segmentation.html#det-full-code",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Pretrained Detectors: Full Code",
+    "text": "Pretrained Detectors: Full Code\n\n\n\nimport json\nimport re\nfrom pathlib import Path\n\nimport cv2\nimport numpy as np\nimport torch\nfrom torchvision.models import detection\n\npenn_dir = Path(\"assets/datasets/penn_fudan\")\n\ndef read_penn(name):\n    # RGB image and its ground-truth boxes (x0, y0, x1, y1); the annotation is 1-based.\n    image = cv2.cvtColor(cv2.imread(str(penn_dir / \"PNGImages\" / f\"{name}.png\")), cv2.COLOR_BGR2RGB)\n    text = (penn_dir / \"Annotation\" / f\"{name}.txt\").read_text()\n    boxes = [[int(v) - 1 for v in m] for m in re.findall(r\"\\((\\d+), (\\d+)\\) - \\((\\d+), (\\d+)\\)\", text)]\n    return image, np.array(boxes, float)\n\ndef iou(a, b):\n    w = max(0, min(a[2], b[2]) - max(a[0], b[0]))\n    h = max(0, min(a[3], b[3]) - max(a[1], b[1]))\n    return w * h / ((a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - w * h)\n\n# 1. The COCO-pretrained detectors: two-stage and one-stage (class 1 is \"person\").\nmodels = {\"Faster R-CNN\": detection.fasterrcnn_mobilenet_v3_large_fpn(weights=\"COCO_V1\"),\n          \"SSDlite\": detection.ssdlite320_mobilenet_v3_large(weights=\"COCO_V1\")}\n\nnames = sorted(p.stem for p in (penn_dir / \"PNGImages\").glob(\"*.png\"))\ngt = {name: read_penn(name)[1] for name in names}\nunlabeled = json.loads(Path(\"assets/19_detection_segmentation/penn_fudan_unlabeled.json\").read_text())\n\nfor model_name, model in models.items():\n    model.eval()\n    # 2. Person detections on every Penn-Fudan image.\n    dets = []\n    for name in names:\n        image, _ = read_penn(name)\n        with torch.no_grad():\n            out = model([torch.tensor(image / 255, dtype=torch.float32).permute(2, 0, 1)])[0]\n        for box, label, score in zip(out[\"boxes\"], out[\"labels\"], out[\"scores\"]):\n            if label == 1:\n                dets.append((name, score.item(), box.numpy()))\n\n    # 3. Match, highest score first: a true positive has IoU &gt;= 0.5 with a ground-truth box not matched yet.\n    #    Detections of people that Penn-Fudan does not label (checked by hand) are ignored.\n    used = {name: np.zeros(len(g), bool) for name, g in gt.items()}\n    hits = []\n    for name, score, box in sorted(dets, key=lambda d: -d[1]):\n        ious = [iou(box, g) for g in gt[name]]\n        j = int(np.argmax(ious))\n        if ious[j] &gt;= 0.5 and not used[name][j]:\n            used[name][j] = True\n            hits.append(1)                              # true positive\n        elif any(iou(box, u) &gt;= 0.5 for u in unlabeled.get(name, [])):\n            continue                                    # an unlabeled person: ignored\n        else:\n            hits.append(0)                              # false positive\n\n    # 4. Precision, recall and AP (the area under the precision-recall curve).\n    tp = np.cumsum(hits)\n    precision = tp / np.arange(1, len(hits) + 1)\n    recall = tp / sum(len(g) for g in gt.values())\n    ap = np.sum(np.diff(np.r_[0, recall]) * precision)\n    print(f\"{model_name}: AP = {ap:.2f}, maximum recall = {recall[-1]:.2f}\")"
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#pedestrians-dalaltriggs-vs.-faster-r-cnn-vs.-ssdlite",
+    "href": "lectures/19_detection_segmentation.html#pedestrians-dalaltriggs-vs.-faster-r-cnn-vs.-ssdlite",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Pedestrians: Dalal–Triggs vs. Faster R-CNN vs. SSDlite",
+    "text": "Pedestrians: Dalal–Triggs vs. Faster R-CNN vs. SSDlite\n\n\n\nThe same 170 photos, matching rule (IoU ≥ 0.5) and AP code as for Dalal–Triggs.\nNo training on Penn-Fudan: AP = 0.99 (Faster R-CNN) and 0.98 (SSDlite), against 0.36 for Dalal–Triggs."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#faces-violajones-vs.-yunet-2023",
+    "href": "lectures/19_detection_segmentation.html#faces-violajones-vs.-yunet-2023",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Faces: Viola–Jones vs. YuNet (2023)",
+    "text": "Faces: Viola–Jones vs. YuNet (2023)\n\n\n\n\n\n\n\n\n\n\nViola–Jones: 8 faces and 2 false positives (red). It misses the 2 faces that are tilted or partly covered.\nYuNet: a small one-stage detector, like YOLO and SSD, trained on faces (233 KB file). It finds all 10 faces, with 5 landmarks each (eyes, nose tip, mouth corners). In OpenCV: cv2.FaceDetectorYN."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#detectors-at-a-glance",
+    "href": "lectures/19_detection_segmentation.html#detectors-at-a-glance",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Detectors at a Glance",
+    "text": "Detectors at a Glance\n\n\n\n\n\n\n\n\n\n\nDetector\nBoxes from\nCNN passes\nPenn-Fudan AP\nTime for one photo\n\n\n\n\nDalal–Triggs (2005)\nsliding windows\n0 (HOG + SVM)\n0.36\n37 ms\n\n\nCNN on sliding windows\nsliding windows\n39,406\n–\nabout 9 min\n\n\nR-CNN (2014)\nselective search\n3,024\n–\nabout 38 s\n\n\nFast R-CNN (2015)\nselective search\n1\n–\n1.5 s\n\n\nFaster R-CNN (2015)\nRPN (learned)\n1\n0.99\n318 ms\n\n\nSSDlite (2018)\na grid of anchors\n1\n0.98\n44 ms\n\n\n\n\nTimes on our machine, for the photos before.\nEach step removes repeated work: windows → proposals → one CNN pass → learned proposals → no proposals.\nTwo-stage (Faster R-CNN) for the best accuracy; one-stage (SSD, YOLO) for real time, on a phone or a robot."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#semantic-segmentation-1",
+    "href": "lectures/19_detection_segmentation.html#semantic-segmentation-1",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Semantic Segmentation",
+    "text": "Semantic Segmentation\n\n\n\nSemantic segmentation: a class for every pixel.\nThe label is an image of class numbers, the size of the photo: here a 128 × 128 matrix (zoom).\nThe labels are masks drawn by hand: slow to make, so the datasets are smaller.\nOxford-IIIT Pet (128 × 128): background, pet, and a thin border where the label is uncertain. The border is ignored in training and evaluation.\nObjects of the same class are not separated: touching people form one region."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#segmentation-loss-and-metrics",
+    "href": "lectures/19_detection_segmentation.html#segmentation-loss-and-metrics",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Segmentation Loss and Metrics",
+    "text": "Segmentation Loss and Metrics\n\n\n\nLoss: cross-entropy at every pixel, averaged over the \\(N\\) pixels:\n\n\\[\n\\bbox[border: 2px solid #c53030; padding: 2px 6px]{L = -\\frac{1}{N}\\sum_{\\text{pixels}} \\log p_{y_t}}\n\\]\n\nIoU of a class: the box formula, on sets of pixels. mIoU: the mean over the classes.\n\n\\[\n\\bbox[border: 2px solid #c53030; padding: 2px 6px]{\\text{IoU} = \\frac{|\\text{predicted} \\cap \\text{true}|}{|\\text{predicted} \\cup \\text{true}|}}\n\\]\n\nPixel accuracy misleads: “all background” is 66% right, with a pet IoU of 0."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#fully-convolutional-networks-2015",
+    "href": "lectures/19_detection_segmentation.html#fully-convolutional-networks-2015",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Fully Convolutional Networks (2015)",
+    "text": "Fully Convolutional Networks (2015)\n\n\n\n\n\n\n\n\n\n\nThe class maps of a classifier, trained to segment: no fully connected layers; a 1 × 1 conv gives one score map per class.\nconv ×2: two 3 × 3 convs (batch norm, ReLU); pool: 2 × 2 max pooling. Trained with per-pixel cross-entropy.\nThe maps are 16× smaller than the photo: bilinear interpolation enlarges them to 128 × 128.\nThe right region, but a smooth outline: interpolation cannot bring back the lost detail. Test mIoU 0.84."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#transposed-convolution",
+    "href": "lectures/19_detection_segmentation.html#transposed-convolution",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Transposed Convolution",
+    "text": "Transposed Convolution\n\n\n\nLearned upsampling. Each input value stamps a copy of the kernel, scaled by the value, into the output. Overlapping stamps add.\nThe kernel is learned, like the kernel of a convolution.\nStride 2: the stamps move 2 output pixels per input pixel: the output is about twice as large.\n3 × 3 kernel: some pixels get 2 or 4 stamps, others 1: an uneven checkerboard pattern.\n2 × 2 kernel: no overlap, exactly twice the size. Used in our networks.\n\n\n\n\n\n  \n  \n    Restart\n    Play"
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#transposed-convolution-as-a-matrix-supplementary",
+    "href": "lectures/19_detection_segmentation.html#transposed-convolution-as-a-matrix-supplementary",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Transposed Convolution as a Matrix (Supplementary)",
+    "text": "Transposed Convolution as a Matrix (Supplementary)\n\n\n\n\n\n\n\n\n\n\nA convolution is linear: \\(\\mathbf{y} = C\\mathbf{x}\\). Each row of \\(C\\) is the kernel placed at one output position.\nThe transposed convolution multiplies by \\(C^\\top\\): the same connections, backwards. It is not the inverse: \\(C^\\top\\mathbf{y}\\) does not give \\(\\mathbf{x}\\) back.\nAutodiff uses \\(C^\\top\\) to send gradients back through a convolution."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#encoderdecoder-networks",
+    "href": "lectures/19_detection_segmentation.html#encoderdecoder-networks",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Encoder–Decoder Networks",
+    "text": "Encoder–Decoder Networks\n\n\n\n\n\n\n\n\n\n\nEncoder: as in the FCN. The maps get smaller and get more channels.\nDecoder: learned upsampling. Each step: a transposed conv (2 × 2, stride 2) doubles the size, then conv ×2 refines.\nOutput: a 1 × 1 conv gives 2 scores (background, pet) for every pixel, at full size.\nAll the information has to pass through the 8 × 8 middle: fine detail is hard to keep. Pet IoU 0.93 on this photo (FCN: 0.86)."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#u-net-2015",
+    "href": "lectures/19_detection_segmentation.html#u-net-2015",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "U-Net (2015)",
+    "text": "U-Net (2015)\n\n\n\n\n\n\n\n\n\n\nSkip connections: each encoder output is copied to the decoder step of the same size and concatenated along the channels.\nThe decoder combines what (deep, coarse maps) with where (early, fine maps).\nPet IoU 0.97 on this photo (encoder–decoder 0.93, FCN 0.86). Now the standard network for per-pixel outputs."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#unet-in-code",
+    "href": "lectures/19_detection_segmentation.html#unet-in-code",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "U-Net in Code",
+    "text": "U-Net in Code\n\n\n\n\nblock(a, b): two 3 × 3 convs, each with batch norm and ReLU.\nDown: a block, then 2 × 2 max pooling.\nUp: ConvTranspose2d with stride 2 doubles the size.\nSkip: torch.cat along the channels. Without it: the encoder–decoder.\nLoss: per-pixel cross-entropy; border pixels ignored.\n\n\n\n\nclass UNet(nn.Module):\n    def __init__(self, n_classes=2):\n        super().__init__()\n        k = (64, 32, 16, 8)\n        self.down = nn.ModuleList([block(3, 8), block(8, 16),\n                                   block(16, 32), block(32, 64)])\n        self.middle = block(64, 128)\n        self.up = nn.ModuleList(\n            [nn.ConvTranspose2d(2 * c, c, 2, stride=2) for c in k])\n        self.dec = nn.ModuleList([block(2 * c, c) for c in k])\n        self.head = nn.Conv2d(8, n_classes, 1)      # 2 scores per pixel\n\n    def forward(self, x):\n        saved = []\n        for down in self.down:                      # down to 16 x 16\n            x = down(x)\n            saved.append(x)\n            x = F.max_pool2d(x, 2)\n        x = self.middle(x)                          # 8 x 8\n        for up, dec in zip(self.up, self.dec):      # up to 128 x 128\n            x = torch.cat([up(x), saved.pop()], 1)  # skip connection\n            x = dec(x)\n        return self.head(x)\n\nloss_fn = nn.CrossEntropyLoss(ignore_index=2)       # 2 = border"
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#unet-full-code",
+    "href": "lectures/19_detection_segmentation.html#unet-full-code",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Segmentation Networks: Full Code",
+    "text": "Segmentation Networks: Full Code\n\n\n\nimport cv2\nimport numpy as np\nimport torch\nimport torch.nn.functional as F\nfrom torch import nn\n\n# 1. Data: Oxford-IIIT Pet, 128 x 128 photos (stored as JPEG bytes) and their trimaps:\n#    0 background, 1 pet, 2 border (ignored). Standardized with the training mean and std.\nd = dict(np.load(\"assets/datasets/oxford_pet/oxford_pet_128.npz\"))\noff = d[\"jpeg_offsets\"]\nX = np.stack([cv2.cvtColor(cv2.imdecode(d[\"jpeg\"][a:b], cv2.IMREAD_COLOR), cv2.COLOR_BGR2RGB)\n              for a, b in zip(off[:-1], off[1:])])\nmean = torch.tensor(X[d[\"train\"]].mean((0, 1, 2)) / 255, dtype=torch.float32)[:, None, None]\nstd = torch.tensor(X[d[\"train\"]].std((0, 1, 2)) / 255, dtype=torch.float32)[:, None, None]\nto_x = lambda idx: (torch.tensor(X[idx] / 255, dtype=torch.float32).permute(0, 3, 1, 2) - mean) / std\nto_y = lambda idx: torch.tensor(d[\"trimap\"][idx], dtype=torch.long)\n\n# 2. The networks. All three share the encoder: 128 -&gt; 64 -&gt; 32 -&gt; 16 -&gt; 8.\ndef block(c_in, c_out):\n    return nn.Sequential(nn.Conv2d(c_in, c_out, 3, padding=1), nn.BatchNorm2d(c_out), nn.ReLU(),\n                         nn.Conv2d(c_out, c_out, 3, padding=1), nn.BatchNorm2d(c_out), nn.ReLU())\n\nclass FCN(nn.Module):\n    # A 1 x 1 conv gives 2 class maps at 8 x 8, enlarged 16x by bilinear interpolation.\n    def __init__(self, n_classes=2):\n        super().__init__()\n        self.down = nn.ModuleList([block(3, 8), block(8, 16), block(16, 32), block(32, 64)])\n        self.middle = block(64, 128)\n        self.head = nn.Conv2d(128, n_classes, 1)\n\n    def forward(self, x):\n        size = x.shape[-2:]\n        for down in self.down:\n            x = F.max_pool2d(down(x), 2)\n        x = self.head(self.middle(x))\n        return F.interpolate(x, size=size, mode=\"bilinear\", align_corners=False)\n\nclass UNet(nn.Module):\n    # skips=False: the encoder-decoder (the same network without skip connections).\n    def __init__(self, skips=True, n_classes=2):\n        super().__init__()\n        self.skips = skips\n        self.down = nn.ModuleList([block(3, 8), block(8, 16), block(16, 32), block(32, 64)])\n        self.middle = block(64, 128)\n        self.up = nn.ModuleList([nn.ConvTranspose2d(2 * k, k, 2, stride=2) for k in (64, 32, 16, 8)])\n        self.dec = nn.ModuleList([block(2 * k if skips else k, k) for k in (64, 32, 16, 8)])\n        self.head = nn.Conv2d(8, n_classes, 1)\n\n    def forward(self, x):\n        saved = []\n        for down in self.down:\n            x = down(x)\n            saved.append(x)\n            x = F.max_pool2d(x, 2)\n        x = self.middle(x)\n        for up, dec in zip(self.up, self.dec):\n            x = up(x)\n            if self.skips:\n                x = torch.cat([x, saved.pop()], 1)\n            x = dec(x)\n        return self.head(x)\n\ndef miou(model, idx):\n    # Mean IoU of background and pet over all pixels of the given photos, border pixels ignored.\n    model.eval()\n    with torch.no_grad():\n        pred = torch.cat([model(to_x(idx[k:k + 100])).argmax(1) for k in range(0, len(idx), 100)])\n    y = to_y(idx)\n    keep = y != 2\n    return np.mean([(((pred == c) & (y == c) & keep).sum() / (((pred == c) | (y == c)) & keep).sum()).item()\n                    for c in (0, 1)])\n\n# 3. Training, the same for all three: per-pixel cross-entropy, Adam, cosine schedule, random flips.\nfor name in (\"fcn\", \"encoder_decoder\", \"unet\"):\n    torch.manual_seed(0)\n    model = FCN() if name == \"fcn\" else UNet(skips=name == \"unet\")\n    loss_fn = nn.CrossEntropyLoss(ignore_index=2)\n    optimizer = torch.optim.Adam(model.parameters(), lr=1e-3)\n    epochs = 15\n    scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, epochs)\n    for epoch in range(epochs):\n        model.train()\n        perm = np.random.permutation(d[\"train\"])\n        for k in range(0, len(perm), 32):\n            x, y = to_x(perm[k:k + 32]), to_y(perm[k:k + 32])\n            flip = torch.rand(len(x)) &lt; .5\n            x[flip], y[flip] = x[flip].flip(-1), y[flip].flip(-1)\n            loss = loss_fn(model(x), y)\n            optimizer.zero_grad()\n            loss.backward()\n            optimizer.step()\n        scheduler.step()\n        print(f\"{name}, epoch {epoch + 1}: validation mIoU {miou(model, d['val']):.3f}\")\n    print(f\"{name}: test mIoU {miou(model, d['test']):.3f}\")\n    torch.save(model.state_dict(), f\"pets_{name}.pt\")"
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#fcn-vs.-encoderdecoder-vs.-u-net",
+    "href": "lectures/19_detection_segmentation.html#fcn-vs.-encoderdecoder-vs.-u-net",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "FCN vs. Encoder–Decoder vs. U-Net",
+    "text": "FCN vs. Encoder–Decoder vs. U-Net\n\n\n\nSame encoder, data and training: only the way back to full size differs.\nTest mIoU: FCN 0.84, encoder–decoder 0.85, U-Net 0.85. The overall shape is easy.\nNear the outline (within 3 pixels): FCN 81%, encoder–decoder 83%, U-Net 85% right. The skips help where detail matters.\nThese photos: where the three differ (legs, ears, tails). On most photos, all three are close."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#a-pretrained-segmenter-lr-aspp-2019",
+    "href": "lectures/19_detection_segmentation.html#a-pretrained-segmenter-lr-aspp-2019",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "A Pretrained Segmenter: LR-ASPP (2019)",
+    "text": "A Pretrained Segmenter: LR-ASPP (2019)\n\n\n\n\n\n\n\n\n\n\nAn FCN on the detectors’ MobileNetV3 backbone: 21 class maps (20 VOC classes + background), enlarged by bilinear interpolation; plus one skip (added, as in U-Net) and a gate from the whole photo.\nPretrained on COCO: 3.2 M parameters, 250 K in the head. segmentation.lraspp_mobilenet_v3_large(weights=...)"
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#segmenters-at-a-glance",
+    "href": "lectures/19_detection_segmentation.html#segmenters-at-a-glance",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Segmenters at a Glance",
+    "text": "Segmenters at a Glance\n\n\n\n\n\n\n\n\n\n\n\nNetwork\nBack to full size\nParameters\nTrained on\nPet test mIoU\nTime per photo\n\n\n\n\nFCN\nbilinear ×16\n296 K\n2,670 pets\n0.84\n2 ms\n\n\nencoder–decoder\n4 transposed convs\n438 K\n2,670 pets\n0.85\n3 ms\n\n\nU-Net\n4 transposed convs + skips\n487 K\n2,670 pets\n0.85\n5 ms\n\n\nLR-ASPP (2019)\nbilinear + one skip\n3.2 M\nCOCO, no pets\n0.88\n22 ms\n\n\n\n\nTimes on our CPU: our networks on a 128 × 128 photo; LR-ASPP on the photo enlarged to 256 × 256. On the small photo itself, LR-ASPP gets only 0.51: it was trained on large photos.\nSmall networks trained on the task do well on one simple task. A large pretrained network knows many classes, without training on these photos."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#instance-segmentation-mask-r-cnn-2017",
+    "href": "lectures/19_detection_segmentation.html#instance-segmentation-mask-r-cnn-2017",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Instance Segmentation: Mask R-CNN (2017)",
+    "text": "Instance Segmentation: Mask R-CNN (2017)\n\n\n\n\n\n\n\n\n\n\nInstance segmentation: a separate mask for every object, even objects of the same class.\nMask R-CNN = Faster R-CNN + a mask head: a small FCN on each box’s crop of the feature maps.\nRoIAlign: RoI pooling without rounding the box to whole feature-map cells, so the mask lines up with the object.\nA 28 × 28 mask for each box, resized into the box. Here 23 people in 2.1 s (44 M parameters, COCO-pretrained)."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#semantic-vs.-instance-segmentation",
+    "href": "lectures/19_detection_segmentation.html#semantic-vs.-instance-segmentation",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Semantic vs. Instance Segmentation",
+    "text": "Semantic vs. Instance Segmentation\n\n\n\n\n\n\n\n\n\n\nSemantic: which pixels are people? Touching people form one region; we cannot count them.\nInstance: which pixels belong to which person? One mask for every detected object.\nPanoptic segmentation combines both: a class for every pixel, and a separate mask for every object."
+  },
+  {
+    "objectID": "lectures/19_detection_segmentation.html#key-takeaways",
+    "href": "lectures/19_detection_segmentation.html#key-takeaways",
+    "title": "Lecture 19 — Detection and Semantic Segmentation",
+    "section": "Key Takeaways",
+    "text": "Key Takeaways\n\nA detector outputs boxes, classes and scores; it is evaluated with AP for each class and mAP.\nA CNN on every sliding window would work, but is far too slow. Region proposals keep only boxes that look like objects.\nR-CNN gives each proposal a class and 4 box offsets, but runs the CNN once per proposal.\nFast R-CNN runs the CNN once; RoI pooling cuts each proposal out of the feature maps at a fixed 7 × 7.\nFaster R-CNN learns the proposals: a region proposal network scores and moves anchors on the same maps.\nOne-stage detectors (YOLO, SSD) predict boxes on a grid in one pass: faster, but weaker on small objects and crowds.\nPretrained CNN detectors far outperform Dalal–Triggs and Viola–Jones, without training on the new photos.\nSemantic segmentation classifies every pixel: per-pixel cross-entropy, evaluated with mIoU.\nAn FCN enlarges a classifier’s class maps; transposed convolutions learn the upsampling; U-Net’s skips bring back fine detail.\nInstance segmentation (Mask R-CNN): Faster R-CNN plus a small FCN that predicts a mask in each box."
   }
 ]
