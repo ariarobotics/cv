@@ -7879,7 +7879,7 @@
     "href": "lectures/19_detection_segmentation.html#learning-objectives",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "Learning Objectives",
-    "text": "Learning Objectives\nBy the end of this lecture, you should be able to:\n\nDescribe what a detector predicts (boxes, classes, scores), and how it is evaluated with AP and mAP.\nExplain why a CNN on sliding windows is impractical, and how region proposals (selective search) help.\nExplain R-CNN: a class and 4 box offsets for each proposal, and why it is slow.\nTurn a classifier into a class map, and explain how Fast R-CNN uses RoI pooling to run the CNN once.\nExplain how Faster R-CNN learns its proposals with anchors, and how one-stage detectors (YOLO, SSD) differ.\nRun pretrained detectors in PyTorch, and compare them with Dalal–Triggs and Viola–Jones.\nDefine semantic segmentation, its per-pixel loss and mIoU, and explain fully convolutional networks.\nExplain transposed convolution, encoder–decoder networks and U-Net, and train them in PyTorch.\nExplain instance segmentation with Mask R-CNN, and how it differs from semantic segmentation."
+    "text": "Learning Objectives\nBy the end of this lecture, you should be able to:\n\nExplain why an MLP is a poor fit for images, and how local, shared weights lead to convolution.\nCompute a convolution layer’s output (kernel, bias, ReLU), and explain translation equivariance.\nDescribe a layer’s inputs and outputs as 3D volumes (height × width × channels), and count its parameters.\nCompute output sizes with stride and padding, and explain max pooling and the receptive field.\nBuild and train a small CNN on FashionMNIST in PyTorch, and compare it with the MLP in accuracy and shift robustness.\nDescribe AlexNet, VGG and GoogLeNet, and how residual connections (ResNet) make very deep networks trainable.\nUse a pretrained network for transfer learning: feature extraction vs. fine-tuning.\nVisualize what a CNN learns: kernels, feature maps, unit responses and embeddings.\nExplain a prediction with occlusion, input gradients and Grad-CAM, and describe adversarial examples."
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#one-backbone-different-heads",
@@ -7900,21 +7900,21 @@
     "href": "lectures/19_detection_segmentation.html#sliding-windows-with-a-cnn",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "Sliding Windows with a CNN?",
-    "text": "Sliding Windows with a CNN?\n\n\n\nIdea: the classical detector, with a CNN classifier in place of HOG + SVM. It would work: a CNN classifies windows far better.\nWindow size: the CNN’s input, 224 × 224 for ResNet-18 trained on ImageNet (Dalal–Triggs: 64 × 128, its HOG size). The pyramid handles objects of other sizes.\nNot practical: with the classical stride (8 pixels) and pyramid, this photo has 39,406 windows. At 13 ms each (ResNet-18 on this CPU), that is 9 minutes for one photo.\nOne shape only: tall people and wide cars need other window shapes, and each shape multiplies the count."
+    "text": "Sliding Windows with a CNN?\n\n\n\nIdea: the classical detector, with a CNN classifier in place of HOG + SVM. It would work: a CNN classifies windows far better.\nWindow size: the CNN’s input, 224 × 224 for ResNet-18 trained on ImageNet (Dalal–Triggs: 64 × 128, its HOG size). The pyramid handles objects of other sizes.\nNot practical: with the classical stride (8 pixels) and pyramid, this photo has 39,406 windows. At 12 ms each (ResNet-18 on this CPU), that is 8 minutes for one photo.\nOne shape only: tall people and wide cars need other window shapes, and each shape multiplies the count."
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#region-proposals",
     "href": "lectures/19_detection_segmentation.html#region-proposals",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "Region Proposals",
-    "text": "Region Proposals\n\n\n\n\n\n\n\n\nSelective Search\n\n\n\nSplit the image into many small regions of similar color.\nRepeatedly merge the two most similar neighboring regions (color, texture, size), until one region is left.\nEvery region along the way gives a box.\n\n\n\n\n\nNo learning, no classes: just boxes that look like “one thing”. Here: 3,024 boxes of all shapes and sizes, in 0.9 s.\nFar fewer than the 39,406 windows. But the boxes fit the people only roughly: a typical person’s best box has an IoU of 0.48."
+    "text": "Region Proposals\n\n\n\n\n\n\n\n\nSelective Search\n\n\n\nSplit the image into many small regions of similar color.\nRepeatedly merge the two most similar neighboring regions (color, texture, size), until one region is left.\nEvery region along the way gives a box.\n\n\n\n\n\nNo learning, no classes: just boxes that look like “one thing”. Here: 3,024 boxes of all shapes and sizes, in 1.2 s.\nFar fewer than the 39,406 windows. But the boxes fit the people only roughly: a typical person’s best box has an IoU of 0.48."
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#r-cnn-2014",
     "href": "lectures/19_detection_segmentation.html#r-cnn-2014",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "R-CNN (2014)",
-    "text": "R-CNN (2014)\n\n\n\n\n\n\n\n\n\n\nThe CNN looks only at the proposals, each cropped and warped to the CNN’s input size.\nFor each proposal, the CNN gives a class (or background) and 4 box offsets that move it onto the object.\nLast, drop the proposals classified as background, and remove duplicate boxes with NMS, for each class.\nStill one CNN pass per proposal: 3,024 passes, about 37 s for this photo on this CPU."
+    "text": "R-CNN (2014)\n\n\n\n\n\n\n\n\n\n\nThe CNN looks only at the proposals, each cropped and warped to the CNN’s input size.\nFor each proposal, the CNN gives a class (or background) and 4 box offsets that move it onto the object.\nLast, drop the proposals classified as background, and remove duplicate boxes with NMS, for each class.\nStill one CNN pass per proposal: 3,024 passes, about 38 s for this photo on this CPU."
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#box-offsets-supplementary",
@@ -7942,7 +7942,7 @@
     "href": "lectures/19_detection_segmentation.html#fast-r-cnn-2015",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "Fast R-CNN (2015)",
-    "text": "Fast R-CNN (2015)\n\n\n\n\n\n\n\n\n\n\nRun the CNN once on the whole photo: its feature maps describe every part of it.\nRoI pooling (RoI: region of interest): the head needs a fixed-size input, but proposals come in all sizes. So each box is cut out of the maps (32× smaller) and max-pooled to 7 × 7: R-CNN’s warping, done on the maps.\nCNN once (0.1 s) + head on 3,024 crops (0.5 s), vs. 37 s for R-CNN. Selective search (0.9 s) is now the slow part."
+    "text": "Fast R-CNN (2015)\n\n\n\n\n\n\n\n\n\n\nRun the CNN once on the whole photo: its feature maps describe every part of it.\nRoI pooling (RoI: region of interest): the head needs a fixed-size input, but proposals come in all sizes. So each box is cut out of the maps (32× smaller) and max-pooled to 7 × 7: R-CNN’s warping, done on the maps.\nCNN once (0.1 s) + head on 3,024 crops (0.5 s), vs. 38 s for R-CNN. Selective search (1.2 s) is now the slow part."
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#faster-r-cnn-2015",
@@ -7998,7 +7998,7 @@
     "href": "lectures/19_detection_segmentation.html#detectors-at-a-glance",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "Detectors at a Glance",
-    "text": "Detectors at a Glance\n\n\n\n\n\n\n\n\n\n\nDetector\nBoxes from\nCNN passes\nPenn-Fudan AP\nTime for one photo\n\n\n\n\nDalal–Triggs (2005)\nsliding windows\n0 (HOG + SVM)\n0.36\n37 ms\n\n\nCNN on sliding windows\nsliding windows\n39,406\n–\nabout 9 min\n\n\nR-CNN (2014)\nselective search\n3,024\n–\nabout 38 s\n\n\nFast R-CNN (2015)\nselective search\n1\n–\n1.5 s\n\n\nFaster R-CNN (2015)\nRPN (learned)\n1\n0.99\n318 ms\n\n\nSSDlite (2018)\na grid of anchors\n1\n0.98\n44 ms\n\n\n\n\nTimes on our machine, for the photos before.\nEach step removes repeated work: windows → proposals → one CNN pass → learned proposals → no proposals.\nTwo-stage (Faster R-CNN) for the best accuracy; one-stage (SSD, YOLO) for real time, on a phone or a robot."
+    "text": "Detectors at a Glance\n\n\n\n\n\n\n\n\n\n\nDetector\nBoxes from\nCNN passes\nPenn-Fudan AP\nTime for one photo\n\n\n\n\nDalal–Triggs (2005)\nsliding windows\n0 (HOG + SVM)\n0.36\n45 ms\n\n\nCNN on sliding windows\nsliding windows\n39,406\n–\nabout 8 min\n\n\nR-CNN (2014)\nselective search\n3,024\n–\nabout 39 s\n\n\nFast R-CNN (2015)\nselective search\n1\n–\n1.8 s\n\n\nFaster R-CNN (2015)\nRPN (learned)\n1\n0.99\n329 ms\n\n\nSSDlite (2018)\na grid of anchors\n1\n0.98\n57 ms\n\n\n\n\nTimes on our machine, for the photos before.\nEach step removes repeated work: windows → proposals → one CNN pass → learned proposals → no proposals.\nTwo-stage (Faster R-CNN) for the best accuracy; one-stage (SSD, YOLO) for real time, on a phone or a robot."
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#semantic-segmentation-1",
@@ -8033,7 +8033,7 @@
     "href": "lectures/19_detection_segmentation.html#transposed-convolution-as-a-matrix-supplementary",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "Transposed Convolution as a Matrix (Supplementary)",
-    "text": "Transposed Convolution as a Matrix (Supplementary)\n\n\n\n\n\n\n\n\n\n\nA convolution is linear: \\(\\mathbf{y} = C\\mathbf{x}\\). Each row of \\(C\\) is the kernel placed at one output position.\nThe transposed convolution multiplies by \\(C^\\top\\): the same connections, backwards. It is not the inverse: \\(C^\\top\\mathbf{y}\\) does not give \\(\\mathbf{x}\\) back.\nAutodiff uses \\(C^\\top\\) to send gradients back through a convolution."
+    "text": "Transposed Convolution as a Matrix (Supplementary)\n\n\n\nThe previous slide’s example: 2 × 2 input, 3 × 3 kernel, stride 2.\nArrange: the kernel at each input pixel’s spot in an empty 5 × 5 image, read row by row, is one column of \\(C^\\top\\).\nMultiply: \\(C^\\top\\mathbf{x}\\) adds the stamps, each scaled by its input value.\nArrange back: the 25 numbers, row by row: the same 5 × 5 output.\n\\(C\\) is the convolution (stride 2) from 5 × 5 to 2 × 2; \\(C^\\top\\) sends values back along the same connections."
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#encoderdecoder-networks",
@@ -8075,28 +8075,28 @@
     "href": "lectures/19_detection_segmentation.html#a-pretrained-segmenter-lr-aspp-2019",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "A Pretrained Segmenter: LR-ASPP (2019)",
-    "text": "A Pretrained Segmenter: LR-ASPP (2019)\n\n\n\n\n\n\n\n\n\n\nAn FCN on the detectors’ MobileNetV3 backbone: 21 class maps (20 VOC classes + background), enlarged by bilinear interpolation; plus one skip (added, as in U-Net) and a gate from the whole photo.\nPretrained on COCO: 3.2 M parameters, 250 K in the head. segmentation.lraspp_mobilenet_v3_large(weights=...)"
+    "text": "A Pretrained Segmenter: LR-ASPP (2019)\n\n\n\n\n\n\n\n\n\n\nAn FCN on the detectors’ MobileNetV3 backbone: 21 class maps (20 classes + background), enlarged by bilinear interpolation; plus one skip (added, as in U-Net).\nPretrained on COCO: 3.2 M parameters, 250 K in the head. From torchvision segmentation.lraspp_mobilenet_v3_large(weights=...)"
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#segmenters-at-a-glance",
     "href": "lectures/19_detection_segmentation.html#segmenters-at-a-glance",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "Segmenters at a Glance",
-    "text": "Segmenters at a Glance\n\n\n\n\n\n\n\n\n\n\n\nNetwork\nBack to full size\nParameters\nTrained on\nPet test mIoU\nTime per photo\n\n\n\n\nFCN\nbilinear ×16\n296 K\n2,670 pets\n0.84\n2 ms\n\n\nencoder–decoder\n4 transposed convs\n438 K\n2,670 pets\n0.85\n3 ms\n\n\nU-Net\n4 transposed convs + skips\n487 K\n2,670 pets\n0.85\n5 ms\n\n\nLR-ASPP (2019)\nbilinear + one skip\n3.2 M\nCOCO, no pets\n0.88\n22 ms\n\n\n\n\nTimes on our CPU: our networks on a 128 × 128 photo; LR-ASPP on the photo enlarged to 256 × 256. On the small photo itself, LR-ASPP gets only 0.51: it was trained on large photos.\nSmall networks trained on the task do well on one simple task. A large pretrained network knows many classes, without training on these photos."
+    "text": "Segmenters at a Glance\n\n\n\n\n\n\n\n\n\n\n\nNetwork\nBack to full size\nParameters\nTrained on\nPet test mIoU\nTime per photo\n\n\n\n\nFCN\nbilinear ×16\n296 K\n2,670 pets\n0.84\n2 ms\n\n\nencoder–decoder\n4 transposed convs\n438 K\n2,670 pets\n0.85\n3 ms\n\n\nU-Net\n4 transposed convs + skips\n487 K\n2,670 pets\n0.85\n4 ms\n\n\nLR-ASPP (2019)\nbilinear + one skip\n3.2 M\nCOCO, no pets\n0.88\n14 ms\n\n\n\n\nTimes on our CPU: our networks on a 128 × 128 photo; LR-ASPP on the photo enlarged to 256 × 256. On the small photo itself, LR-ASPP gets only 0.51: it was trained on large photos.\nSmall networks trained on the task do well on one simple task. A large pretrained network knows many classes, without training on these photos."
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#instance-segmentation-mask-r-cnn-2017",
     "href": "lectures/19_detection_segmentation.html#instance-segmentation-mask-r-cnn-2017",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "Instance Segmentation: Mask R-CNN (2017)",
-    "text": "Instance Segmentation: Mask R-CNN (2017)\n\n\n\n\n\n\n\n\n\n\nInstance segmentation: a separate mask for every object, even objects of the same class.\nMask R-CNN = Faster R-CNN + a mask head: a small FCN on each box’s crop of the feature maps.\nRoIAlign: RoI pooling without rounding the box to whole feature-map cells, so the mask lines up with the object.\nA 28 × 28 mask for each box, resized into the box. Here 23 people in 2.1 s (44 M parameters, COCO-pretrained)."
+    "text": "Instance Segmentation: Mask R-CNN (2017)\n\n\n\n\n\n\n\n\n\n\nInstance segmentation: a separate mask for every object, even touching objects of the same class.\nDetect first: Faster R-CNN gives one box per object (NMS removes duplicates). Each box is one instance.\nThen segment each box: a mask head (a small FCN) predicts which pixels in the box are its object.\nRoIAlign: RoI pooling without rounding to whole cells, so each mask lines up with its object."
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#semantic-vs.-instance-segmentation",
     "href": "lectures/19_detection_segmentation.html#semantic-vs.-instance-segmentation",
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "Semantic vs. Instance Segmentation",
-    "text": "Semantic vs. Instance Segmentation\n\n\n\n\n\n\n\n\n\n\nSemantic: which pixels are people? Touching people form one region; we cannot count them.\nInstance: which pixels belong to which person? One mask for every detected object.\nPanoptic segmentation combines both: a class for every pixel, and a separate mask for every object."
+    "text": "Semantic vs. Instance Segmentation\n\n\n\n\n\n\n\n\n\n\nSemantic: every pixel gets a class (here: person or background), but touching people form one region.\nInstance: one mask for every detected object; the other pixels (sky, road) get no label.\nPanoptic: both at once. Every pixel gets a class (sky, road, …), and each object its own mask."
   },
   {
     "objectID": "lectures/19_detection_segmentation.html#key-takeaways",
