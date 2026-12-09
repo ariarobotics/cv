@@ -214,7 +214,7 @@
     "href": "lectures/index.html",
     "title": "Lectures",
     "section": "",
-    "text": "Lecture slides and supporting materials will be added here throughout the semester.\nEach lecture is available as an interactive presentation and as a PDF for downloading, printing, or taking notes.\n\n\n\n\n\n\n\n  \n    \n      Lecture 01 — Introduction to Computer Vision\n    \n\n    \n    Course overview, computer vision applications, and important course logistics.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 02 — Image Formation and Digital Images\n    \n\n    \n    Images as signals, sampling, sensor arrays, resolution, quantization, image arrays, color images, and basic Python image representation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 03 — Image Filtering\n    \n\n    \n    Local image filtering, correlation, convolution, Gaussian and Sobel filters, separability, template matching, and nonlinear median filtering.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 04 — Image Pyramids\n    \n\n    \n    Image downsampling, aliasing, anti-aliasing, Gaussian image pyramids, Laplacian image pyramids, and multiscale image representations.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 05 — Fourier Transform\n    \n\n    \n    Fourier series, spatial frequency, the discrete Fourier transform, frequency-domain visualization, filtering, convolution, and image sampling.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 06 — Edge Detection\n    \n\n    \n    Image edges, gradients, Gaussian derivatives, and Canny edge detection.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 07 — Feature Points\n    \n\n    \n    Feature detection, description, and matching; Harris corners and SIFT.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 08 — Hough Transform\n    \n\n    \n    Detecting lines and parametric shapes through voting in parameter space.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 09 — Color\n    \n\n    \n    Color perception, representation, and processing in computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 10 — Optical Flow\n    \n\n    \n    Estimating apparent motion between image frames.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 11 — Camera Geometry\n    \n\n    \n    Pinhole and lens cameras, perspective projection, homogeneous coordinates, transformations, and the camera matrix.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 12 — Camera Calibration\n    \n\n    \n    Camera calibration, intrinsic and extrinsic parameters, and lens distortion.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 13 — Two-View Geometry\n    \n\n    \n    Two-view geometry, epipolar constraints, and 3D reconstruction.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 14 — Stereo Vision\n    \n\n    \n    Stereo vision, disparity, and depth estimation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 15 — Machine Learning for Computer Vision\n    \n\n    \n    Machine learning foundations for computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 16 — Classical Object Detection\n    \n\n    \n    Classical object detection methods for computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 17 — Neural Networks and Training\n    \n\n    \n    Neural networks and training.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 18 — Convolutional Neural Networks and Transfer Learning\n    \n\n    \n    Convolutional neural networks and transfer learning.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 19 — Detection and Semantic Segmentation\n    \n\n    \n    Object detection and semantic segmentation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n\nNo matching items"
+    "text": "Lecture slides and supporting materials will be added here throughout the semester.\nEach lecture is available as an interactive presentation and as a PDF for downloading, printing, or taking notes.\n\n\n\n\n\n\n\n  \n    \n      Lecture 01 — Introduction to Computer Vision\n    \n\n    \n    Course overview, computer vision applications, and important course logistics.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 02 — Image Formation and Digital Images\n    \n\n    \n    Images as signals, sampling, sensor arrays, resolution, quantization, image arrays, color images, and basic Python image representation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 03 — Image Filtering\n    \n\n    \n    Local image filtering, correlation, convolution, Gaussian and Sobel filters, separability, template matching, and nonlinear median filtering.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 04 — Image Pyramids\n    \n\n    \n    Image downsampling, aliasing, anti-aliasing, Gaussian image pyramids, Laplacian image pyramids, and multiscale image representations.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 05 — Fourier Transform\n    \n\n    \n    Fourier series, spatial frequency, the discrete Fourier transform, frequency-domain visualization, filtering, convolution, and image sampling.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 06 — Edge Detection\n    \n\n    \n    Image edges, gradients, Gaussian derivatives, and Canny edge detection.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 07 — Feature Points\n    \n\n    \n    Feature detection, description, and matching; Harris corners and SIFT.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 08 — Hough Transform\n    \n\n    \n    Detecting lines and parametric shapes through voting in parameter space.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 09 — Color\n    \n\n    \n    Color perception, representation, and processing in computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 10 — Optical Flow\n    \n\n    \n    Estimating apparent motion between image frames.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 11 — Camera Geometry\n    \n\n    \n    Pinhole and lens cameras, perspective projection, homogeneous coordinates, transformations, and the camera matrix.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 12 — Camera Calibration\n    \n\n    \n    Camera calibration, intrinsic and extrinsic parameters, and lens distortion.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 13 — Two-View Geometry\n    \n\n    \n    Two-view geometry, epipolar constraints, and 3D reconstruction.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 14 — Stereo Vision\n    \n\n    \n    Stereo vision, disparity, and depth estimation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 15 — Machine Learning for Computer Vision\n    \n\n    \n    Machine learning foundations for computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 16 — Classical Object Detection\n    \n\n    \n    Classical object detection methods for computer vision.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 17 — Neural Networks and Training\n    \n\n    \n    Neural networks and training.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 18 — Convolutional Neural Networks and Transfer Learning\n    \n\n    \n    Convolutional neural networks and transfer learning.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 19 — Detection and Semantic Segmentation\n    \n\n    \n    Object detection and semantic segmentation.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 20 — Attention, Vision Transformers, and Foundation Models\n    \n\n    \n    Attention, vision transformers, and foundation models.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n  \n    \n      Lecture 22 — Course Recap\n    \n\n    \n    The semester at a glance, how classical and modern computer vision connect, and where to go next.\n    \n\n    \n      \n        View Slides\n      \n      \n        PDF\n      \n    \n  \n\n\nNo matching items"
   },
   {
     "objectID": "lectures/07_features.html#learning-objectives",
@@ -8104,5 +8104,411 @@
     "title": "Lecture 19 — Detection and Semantic Segmentation",
     "section": "Key Takeaways",
     "text": "Key Takeaways\n\nA detector outputs boxes, classes and scores; it is evaluated with AP for each class and mAP.\nA CNN on every sliding window would work, but is far too slow. Region proposals keep only boxes that look like objects.\nR-CNN gives each proposal a class and 4 box offsets, but runs the CNN once per proposal.\nFast R-CNN runs the CNN once; RoI pooling cuts each proposal out of the feature maps at a fixed 7 × 7.\nFaster R-CNN learns the proposals: a region proposal network scores and moves anchors on the same maps.\nOne-stage detectors (YOLO, SSD) predict boxes on a grid in one pass: faster, but weaker on small objects and crowds.\nPretrained CNN detectors far outperform Dalal–Triggs and Viola–Jones, without training on the new photos.\nSemantic segmentation classifies every pixel: per-pixel cross-entropy, evaluated with mIoU.\nAn FCN enlarges a classifier’s class maps; transposed convolutions learn the upsampling; U-Net’s skips bring back fine detail.\nInstance segmentation (Mask R-CNN): Faster R-CNN plus a small FCN that predicts a mask in each box."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#learning-objectives",
+    "href": "lectures/20_vision_transformers.html#learning-objectives",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lecture, you should be able to:\n\nExplain why recognition needs context, and contrast convolution (fixed, local weights) with attention (weights computed from the content, over all patches).\nCompute self-attention by hand: queries, keys and values, similarity scores, softmax weights and the weighted average.\nExplain multi-head attention, position embeddings, layer norm and the MLP, and how they form a transformer encoder block.\nTell self-attention from cross-attention, and encoders from decoders.\nDescribe the Vision Transformer: patches, patch embedding (a strided convolution), class token, encoder blocks and head.\nBuild and train a small ViT on FashionMNIST in PyTorch, and compare it with the CNN.\nExplain inductive bias, and why a ViT needs more data than a CNN.\nDefine a foundation model, and explain how DINO and CLIP learn without hand labels.\nUse DINO, CLIP, SAM and a VLM from Hugging Face, and choose one for a task, knowing its limits."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#context-matters",
+    "href": "lectures/20_vision_transformers.html#context-matters",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Context Matters",
+    "text": "Context Matters\n\n\n\nA small patch alone is often ambiguous: these four could be the same white surface.\nIn the whole image they’re obviously a fridge, a dishwasher, a cabinet and the ceiling: context decides.\nWords work the same way: “serve” means different things in “serve the ball” and “serve the soup”.\nTo recognize a patch, a network must combine it with far-away parts of the image."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#convolution-vs.-attention",
+    "href": "lectures/20_vision_transformers.html#convolution-vs.-attention",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Convolution vs. Attention",
+    "text": "Convolution vs. Attention\n\n\n\nConvolution: each output pixel comes from a small window (2 × 2 pixels), with the same kernel at every position.\nAttention: each output patch is a weighted sum of all patches.\nThe weights are computed from the image. Row 1 of the table (red): patch 1 takes 0.44 from itself and 0.44 from patch 3, which also holds the line (arrow widths)."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#tokens-words-and-patches",
+    "href": "lectures/20_vision_transformers.html#tokens-words-and-patches",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Tokens: Words and Patches",
+    "text": "Tokens: Words and Patches\n\n\n\nTransformers came from language (2017, translation). A sentence is split into tokens: words or word pieces.\nThe model has a vocabulary: all the words and word pieces it knows. Each token’s vector is its row of a learned table with one row per vocabulary entry: the embedding.\nAn image is split into patches. Each patch (16 × 16 × 3 = 768 numbers) is multiplied by a learned matrix \\(W_E\\) to get its token: the patch embedding."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#the-vision-transformer-at-a-glance",
+    "href": "lectures/20_vision_transformers.html#the-vision-transformer-at-a-glance",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "The Vision Transformer at a Glance",
+    "text": "The Vision Transformer at a Glance\n\n\n\nVision Transformer (ViT): cut the image into patches; each patch becomes a token (a vector).\nAdd one extra token, the class token: a learned vector that belongs to no patch. Its job is to collect information from all patches for the answer.\nEncoder blocks update all tokens.\nAt the end only the class token is used: the classification head (a linear layer and softmax, as at the end of a CNN) turns it into class probabilities."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#inside-an-encoder-block",
+    "href": "lectures/20_vision_transformers.html#inside-an-encoder-block",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Inside an Encoder Block",
+    "text": "Inside an Encoder Block\n\n\n\nAttention lets tokens exchange information. A transformer is a stack of encoder blocks, each with attention and an MLP.\nWhy each piece:\n\nattention: each token gathers information from the others;\nMLP: each token processes what it gathered, on its own;\nresidual connections (as in ResNet): keep the input, help deep stacks train;\nlayer norm: rescales (normalizes) each token’s numbers to a stable range.\n\nTransformers for translation also have decoder blocks, which write text. A ViT only reads, so it has encoder blocks only.\nWe look at each piece in turn, starting with attention."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#attention-a-weighted-average-of-tokens",
+    "href": "lectures/20_vision_transformers.html#attention-a-weighted-average-of-tokens",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Attention: A Weighted Average of Tokens",
+    "text": "Attention: A Weighted Average of Tokens\n\n\n\nAttention replaces each token by a weighted average of all tokens:\n\n\\[\\bbox[border: 2px solid #c53030; padding: 2px 6px]{y_i = \\sum_j w_{ij}\\, x_j}\\]\n\nWeights are \\(\\geq 0\\), and each row sums to 1.\nA line patch takes 0.44 from itself and 0.44 from the other line patch. An empty patch takes 0.25 from each: its output holds a faint line.\nThe weights are not learned: they are computed from the tokens, again for every image.\n\n\n\n\n\n  \n  \n    Restart\n    Play"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#attention-weights-from-similarity",
+    "href": "lectures/20_vision_transformers.html#attention-weights-from-similarity",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Attention Weights from Similarity",
+    "text": "Attention Weights from Similarity\n\n\n\nWhere do the weights come from? A patch should take the most from the patches that are similar to it.\nSimilarity: the dot product of two tokens, \\(s_{ij} = x_i \\cdot x_j\\). Here: the number of ink pixels two patches share.\nSoftmax (as at the output of a classifier) turns each row of scores into weights: exponentiate, then divide by the row’s sum.\n\n\\[\\bbox[border: 2px solid #c53030; padding: 2px 6px]{w_{ij} = \\frac{e^{s_{ij}}}{\\sum_k e^{s_{ik}}}}\\]\n\nNothing is learned yet: attention on raw patches has no parameters."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#queries-keys-and-values",
+    "href": "lectures/20_vision_transformers.html#queries-keys-and-values",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Queries, Keys and Values",
+    "text": "Queries, Keys and Values\n\n\n\nRaw pixels are a fixed way to compare tokens. Attention instead learns how: each token \\(x_i\\) (its 4 numbers as a vector) is multiplied by three learned matrices:\n\nquery \\(q_i = x_i W_Q\\): what token \\(i\\) looks for;\nkey \\(k_j = x_j W_K\\): what token \\(j\\) offers;\nvalue \\(v_j = x_j W_V\\): what token \\(j\\) passes on.\n\nScore \\(q_i \\cdot k_j / \\sqrt{d}\\): how well token \\(j\\) matches what token \\(i\\) looks for (\\(d\\): length of \\(q\\); dividing by \\(\\sqrt{d}\\) keeps scores small). Softmax of each row gives the weights \\(w_{ij}\\), and \\(y_i = \\sum_j w_{ij}\\, v_j\\).\nSelf-attention: queries, keys and values all come from the same tokens."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#self-attention-step-by-step",
+    "href": "lectures/20_vision_transformers.html#self-attention-step-by-step",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Self-Attention Step by Step",
+    "text": "Self-Attention Step by Step\n\n\n\nEach row is one token (one patch).\nThe two line patches score high with each other, so they attend to each other.\nThe empty patches have zero queries: equal weights on all four.\n\n\n\n\n\n  \n  \n    Restart\n    Play"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#self-attention-in-matrix-form",
+    "href": "lectures/20_vision_transformers.html#self-attention-in-matrix-form",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Self-Attention in Matrix Form",
+    "text": "Self-Attention in Matrix Form\n\n\n\nStack the tokens as the rows of a matrix \\(X\\) (\\(N\\) tokens × \\(D\\) numbers): \\(Q = XW_Q\\), \\(K = XW_K\\), \\(V = XW_V\\).\n\\(QK^T\\) holds all query–key scores at once: an \\(N \\times N\\) matrix.\n\n\\[\\bbox[border: 2px solid #c53030; padding: 2px 6px]{\\text{softmax}\\!\\left(QK^T/\\sqrt{d}\\right) V}\\]\n\nWhy this form: a whole attention layer is a few matrix products and a softmax, for all tokens at once. This is how code computes it, fast on a GPU.\nThe \\(N \\times N\\) scores also show the cost: twice the tokens, four times the scores."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#self-attention-vs.-cross-attention",
+    "href": "lectures/20_vision_transformers.html#self-attention-vs.-cross-attention",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Self-Attention vs. Cross-Attention",
+    "text": "Self-Attention vs. Cross-Attention\n\n\n\nSelf-attention: queries, keys and values all come from the same tokens. The patches of an image attend to each other.\nCross-attention: queries come from one set of tokens; keys and values from another. Each query token gathers information from the other set.\nExample: the words of a caption being written attend to the patches of an image, to find what to describe.\nOutput: one new token per query token."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#one-layer-reaches-every-patch",
+    "href": "lectures/20_vision_transformers.html#one-layer-reaches-every-patch",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "One Layer Reaches Every Patch",
+    "text": "One Layer Reaches Every Patch\n\n\n\nConvolution: information moves one pixel per layer. With 3 × 3 kernels, the top-left output first sees the bottom-right pixel of this 4 × 4 image after 3 layers.\nOn a 224 × 224 image, corner to corner takes 223 layers of 3 × 3 convolutions (CNNs shorten this with pooling and strides).\nAttention: every patch sees every patch in one layer.\n\n\n\n\n\n  \n  \n    Restart\n    Play"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#multi-head-attention",
+    "href": "lectures/20_vision_transformers.html#multi-head-attention",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Multi-Head Attention",
+    "text": "Multi-Head Attention\n\n\n\nOne attention compares tokens in one way. Multi-head attention runs several attentions (heads) side by side, each with its own learned \\(W_Q\\), \\(W_K\\), \\(W_V\\). Right: each head’s attention weights.\nHead 1 compares the ink in the left and right columns: the two line patches attend to each other.\nHead 2 compares the ink on the diagonals: the diagonal patch attends mostly to itself.\nConcatenate: put each token’s two head outputs side by side (4 + 4 = 8 numbers). The learned matrix \\(W_O\\) (8 × 4) maps them back to 4 numbers per token."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#position-embeddings",
+    "href": "lectures/20_vision_transformers.html#position-embeddings",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Position Embeddings",
+    "text": "Position Embeddings\n\n\n\nAttention compares tokens by content only. Shuffling the patches only shuffles the outputs: the two images on the right give the same outputs, in another order (same average).\nPosition embeddings: add a vector \\(p_i\\) to the token of position \\(i\\):\n\n\\[\\bbox[border: 2px solid #c53030; padding: 2px 6px]{x_i \\leftarrow x_i + p_i}\\]\n\nHere \\(p_i\\) puts 0.5 in the \\(i\\)-th number. Now the same patch at another position is a different token, and the two images give different outputs.\nIn a ViT, the \\(p_i\\) are learned."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#layer-norm",
+    "href": "lectures/20_vision_transformers.html#layer-norm",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Layer Norm",
+    "text": "Layer Norm\n\n\n\nLayer norm rescales each token on its own: subtract the mean \\(\\mu\\) of its numbers, divide by their standard deviation \\(\\sigma\\), then scale and shift with learned \\(\\gamma\\), \\(\\beta\\):\n\n\\[\\bbox[border: 2px solid #c53030; padding: 2px 6px]{\\gamma \\odot \\frac{x - \\mu}{\\sigma} + \\beta}\\]\n\nTokens with the same pattern at different scales give the same result: the pattern stays, the scale goes.\nWhy: through many blocks, a token’s numbers can grow or shrink. Layer norm keeps them in a stable range, which makes training easier.\nUnlike batch norm (over a batch of images), it needs only the token itself."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#an-mlp-on-each-token",
+    "href": "lectures/20_vision_transformers.html#an-mlp-on-each-token",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "An MLP on Each Token",
+    "text": "An MLP on Each Token\n\n\n\nAfter attention, an MLP processes each token on its own, with the same weights for every token.\n\\(h = \\text{ReLU}(x W_1 + b_1)\\), \\(y = h W_2 + b_2\\). In a ViT, \\(W_1, b_1, W_2, b_2\\) are learned."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#the-transformer-encoder-block",
+    "href": "lectures/20_vision_transformers.html#the-transformer-encoder-block",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "The Transformer Encoder Block",
+    "text": "The Transformer Encoder Block\n\n\n\nAll the pieces together, with residual connections around attention and the MLP:\n\n\\[\\bbox[border: 2px solid #c53030; padding: 2px 6px]{\\begin{aligned} x &\\leftarrow x + \\text{Attention}(\\text{LN}(x)) \\\\ x &\\leftarrow x + \\text{MLP}(\\text{LN}(x)) \\end{aligned}}\\]\n\nLearned: \\(\\gamma, \\beta\\) of each layer norm; \\(W_Q, W_K, W_V, W_O\\) of attention; \\(W_1, b_1, W_2, b_2\\) of the MLP.\nThe output has the same shape as the input (\\(N\\) tokens × \\(d\\) numbers), so blocks can be stacked."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#encoders-and-decoders",
+    "href": "lectures/20_vision_transformers.html#encoders-and-decoders",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Encoders and Decoders",
+    "text": "Encoders and Decoders\n\n\n\nThe first transformer (2017) translated text, with two stacks of blocks.\nEncoder: reads the whole input sentence. Self-attention: every input token sees every other. Output: one vector per input token.\nDecoder: writes the output sentence one token at a time. Each block has self-attention over the words written so far (each sees only earlier words), cross-attention to the encoder’s outputs, and an MLP.\nA ViT only reads an image to classify it: encoder only. Text generators such as GPT: decoder only."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#the-baby-vit",
+    "href": "lectures/20_vision_transformers.html#the-baby-vit",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "The Baby ViT",
+    "text": "The Baby ViT\n\n\n\nTask: classify the line in a 4 × 4 image: vertical, horizontal, diagonal or anti-diagonal.\nTraining: all 14 such images, 1,500 steps of Adam (3 s on a CPU). Afterwards, all 14 are classified correctly.\nNetwork: 2 × 2 patches, tokens of 4 numbers; one encoder block with one attention head; MLP 4 → 8 → 4.\nThe class token is a learned vector, the same for every image. In the block it gathers information from the patches; after the block it is the only token the head sees.\n244 learned numbers in total (right)."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#the-baby-vit-step-by-step",
+    "href": "lectures/20_vision_transformers.html#the-baby-vit-step-by-step",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "The Baby ViT, Step by Step",
+    "text": "The Baby ViT, Step by Step\n\n\n\n  \n  \n    Restart\n    Play"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#patch-embedding-as-a-convolution",
+    "href": "lectures/20_vision_transformers.html#patch-embedding-as-a-convolution",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Patch Embedding as a Convolution",
+    "text": "Patch Embedding as a Convolution\n\n\n\nMultiplying every patch by the same learned \\(W_E\\) is a convolution whose kernel is the patch size and whose stride equals the kernel size.\nStride = kernel size: the windows don’t overlap, so each output sees one patch only. Nothing is mixed between patches.\nEach output channel gives one number of the token: \\(d\\) channels, tokens of \\(d\\) numbers. Flattening the grid of outputs gives one token per patch.\nIt is simply a fast way to compute all patch tokens."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#vision-transformer-2020",
+    "href": "lectures/20_vision_transformers.html#vision-transformer-2020",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Vision Transformer (2020)",
+    "text": "Vision Transformer (2020)\n\n\n\nVision Transformer (ViT): the transformer of language models, applied to image patches with almost no change.\nDeiT (Data-efficient Image Transformer, 2021): a ViT trained on ImageNet alone (1.3 M images).\nCost: attention scores every pair of tokens: 197² ≈ 39,000 scores per head and block. Twice the image size → 4× the tokens → 16× the scores."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#a-vit-for-fashionmnist",
+    "href": "lectures/20_vision_transformers.html#a-vit-for-fashionmnist",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "A ViT for FashionMNIST",
+    "text": "A ViT for FashionMNIST\n\n\n\nPatches of 4 × 4 pixels. Patch embedding: a 4 × 4 convolution with stride 4 (the same 16 × 64 matrix \\(W_E\\) on each patch, no mixing between patches). Flattened: 49 tokens of 64 numbers, plus a class token.\n4 encoder blocks with 4 heads each; MLP 64 → 128 → 64.\n139,018 parameters, 2.8× the 50,186 of the CNN for FashionMNIST.\nThe same data and training loop as the CNN."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#vit-in-code",
+    "href": "lectures/20_vision_transformers.html#vit-in-code",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "FashionMNIST ViT in Code",
+    "text": "FashionMNIST ViT in Code\n\n\n\n\nqkv: one linear layer makes \\(Q\\), \\(K\\) and \\(V\\) for all heads.\nA: softmax of \\(QK^T/\\sqrt{d}\\), one \\(N \\times N\\) matrix per head.\nBlock: attention, then MLP, each with layer norm and a residual connection.\nViT: patch embedding (a strided conv), class token, positions, blocks, head on the class token.\nTraining: the CNN’s loop, with Adam and a cosine learning-rate schedule.\n\n\n\n\nclass Attention(nn.Module):\n    def __init__(self, dim, heads):\n        super().__init__()\n        self.heads = heads\n        self.qkv = nn.Linear(dim, 3 * dim)    # W_Q, W_K, W_V\n        self.out = nn.Linear(dim, dim)        # W_O\n    def forward(self, x):                     # B x N x D\n        B, N, D = x.shape\n        h, d = self.heads, D // self.heads\n        qkv = self.qkv(x).reshape(B, N, 3, h, d)\n        q, k, v = qkv.permute(2, 0, 3, 1, 4)  # B x h x N x d\n        A = (q @ k.transpose(-2, -1) / d ** 0.5).softmax(-1)\n        out = (A @ v).transpose(1, 2).reshape(B, N, D)\n        return self.out(out)\n\n# Block.forward: two residual steps\nx = x + self.attn(self.norm1(x))\nx = x + self.mlp(self.norm2(x))\n\n# ViT.forward\nt = self.embed(x).flatten(2).transpose(1, 2)  # B x 49 x 64\ncls = self.cls.expand(len(t), -1, -1)\nt = torch.cat([cls, t], 1) + self.pos         # B x 50 x 64\nlogits = self.head(self.norm(self.blocks(t))[:, 0])"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#vit-full-code",
+    "href": "lectures/20_vision_transformers.html#vit-full-code",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "FashionMNIST ViT: Full Code",
+    "text": "FashionMNIST ViT: Full Code\n\n\n\nimport gzip\nimport time\nfrom pathlib import Path\n\nimport numpy as np\nimport torch\nfrom torch import nn\n\ndata_dir = Path(\"assets/datasets/fashion_mnist\")\n\n# 1. Data: the same 50,000 / 10,000 / 10,000 split as before. Pixels scaled to 0–1.\ndef read_idx(name, offset):\n    with gzip.open(data_dir / name) as f:\n        return np.frombuffer(f.read(), np.uint8, offset=offset)\n\ndef images(name):                                    # N x 1 x 28 x 28\n    return torch.tensor(read_idx(name, 16).reshape(-1, 1, 28, 28) / 255, dtype=torch.float32)\n\ndef labels(name):\n    return torch.tensor(read_idx(name, 8), dtype=torch.long)\n\nX, y = images(\"train-images-idx3-ubyte.gz\"), labels(\"train-labels-idx1-ubyte.gz\")\nX_test, y_test = images(\"t10k-images-idx3-ubyte.gz\"), labels(\"t10k-labels-idx1-ubyte.gz\")\nX_train, y_train, X_val, y_val = X[:50000], y[:50000], X[50000:], y[50000:]\n\n# 2. The ViT: patch embedding, class token, position embeddings, 4 encoder blocks, linear head.\nclass Attention(nn.Module):\n    def __init__(self, dim, heads):\n        super().__init__()\n        self.heads = heads\n        self.qkv = nn.Linear(dim, 3 * dim)            # W_Q, W_K, W_V of all heads\n        self.out = nn.Linear(dim, dim)                # W_O: mixes the heads\n    def forward(self, x):\n        B, N, D = x.shape\n        q, k, v = self.qkv(x).reshape(B, N, 3, self.heads, D // self.heads).permute(2, 0, 3, 1, 4)\n        self.weights = (q @ k.transpose(-2, -1) / (D // self.heads) ** 0.5).softmax(-1)\n        return self.out((self.weights @ v).transpose(1, 2).reshape(B, N, D))\n\nclass Block(nn.Module):\n    def __init__(self, dim, heads):\n        super().__init__()\n        self.norm1, self.attn = nn.LayerNorm(dim), Attention(dim, heads)\n        self.norm2 = nn.LayerNorm(dim)\n        self.mlp = nn.Sequential(nn.Linear(dim, 2 * dim), nn.GELU(), nn.Linear(2 * dim, dim))\n    def forward(self, x):\n        x = x + self.attn(self.norm1(x))              # attention + residual\n        return x + self.mlp(self.norm2(x))            # MLP + residual\n\nclass ViT(nn.Module):\n    def __init__(self, patch=4, dim=64, depth=4, heads=4, n_classes=10):\n        super().__init__()\n        self.embed = nn.Conv2d(1, dim, patch, stride=patch)\n        self.cls = nn.Parameter(torch.zeros(1, 1, dim))\n        self.pos = nn.Parameter(torch.randn(1, (28 // patch) ** 2 + 1, dim) * 0.02)\n        self.blocks = nn.Sequential(*[Block(dim, heads) for _ in range(depth)])\n        self.norm, self.head = nn.LayerNorm(dim), nn.Linear(dim, n_classes)\n    def forward(self, x):\n        t = self.embed(x).flatten(2).transpose(1, 2)\n        t = torch.cat([self.cls.expand(len(t), -1, -1), t], 1) + self.pos\n        return self.head(self.norm(self.blocks(t))[:, 0])\n\ndef accuracy(model, images, labels):\n    model.eval()\n    with torch.no_grad():\n        acc = np.mean([(model(images[i:i + 1000]).argmax(1) == labels[i:i + 1000]).float().mean().item()\n                       for i in range(0, len(images), 1000)])\n    model.train()\n    return acc\n\n# 3. Training: Adam with a cosine learning-rate schedule, batch 64, 10 epochs; keep the best epoch on validation.\ntorch.manual_seed(0)\nmodel = ViT()\nepochs, batch = 10, 64\nsteps = epochs * ((len(X_train) + batch - 1) // batch)\noptimizer = torch.optim.Adam(model.parameters(), lr=1e-3)\nscheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, steps)\nloss_fn = nn.CrossEntropyLoss()\nbest_acc, t0 = 0, time.perf_counter()\nfor epoch in range(epochs):\n    perm = torch.randperm(len(X_train))\n    for i in range(0, len(X_train), batch):\n        b = perm[i:i + batch]\n        loss = loss_fn(model(X_train[b]), y_train[b])\n        optimizer.zero_grad()\n        loss.backward()\n        optimizer.step()\n        scheduler.step()                              # the learning rate decays every step\n    val_acc = accuracy(model, X_val, y_val)\n    print(f\"epoch {epoch + 1}: validation accuracy {100 * val_acc:.1f}%\")\n    if val_acc &gt; best_acc:\n        best_acc, best_state = val_acc, {k: v.clone() for k, v in model.state_dict().items()}\ntrain_time = time.perf_counter() - t0\n\n# 4. Test, and save the weights.\nmodel.load_state_dict(best_state)\nprint(f\"test accuracy: {100 * accuracy(model, X_test, y_test):.1f}%, training time: {train_time:.0f} s\")\nprint(f\"parameters: {sum(p.numel() for p in model.parameters()):,}\")\ntorch.save(model.state_dict(), \"fashion_vit.pt\")"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#our-fashionmnist-benchmark-vit",
+    "href": "lectures/20_vision_transformers.html#our-fashionmnist-benchmark-vit",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Our FashionMNIST Benchmark: ViT",
+    "text": "Our FashionMNIST Benchmark: ViT\n\n\n\n\n\n\n\n\n\n\n\nMethod\nInput\nTest accuracy\nTraining time\nTime per image\nModel size\n\n\n\n\nKNN (\\(k\\) = 6)\n784 pixels\n85.0%\nnone\n5.5 ms\n157 MB\n\n\nKNN (\\(k\\) = 6)\n50 PCA features\n85.6%\nPCA only\n0.3 ms\n10 MB\n\n\nSVM (RBF)\n50 PCA features\n88.8%\n15.4 s\n0.2 ms\n3.1 MB\n\n\nMLP\n784 pixels\n88.2%\n16.6 s\n0.1 ms\n0.9 MB\n\n\nRegularized MLP\n784 pixels\n89.5%\n30.7 s\n&lt; 0.1 ms\n0.9 MB\n\n\nCNN\n28 × 28 image\n91.0%\n146.4 s\n0.1 ms\n0.2 MB\n\n\nViT\n49 patches\n88.4%\n400 s\n0.2 ms\n0.6 MB\n\n\n\n\nViT: -2.7 points against the CNN, about the regularized MLP, with 2.8× the CNN’s parameters."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#cnn-vs.-vit-inductive-bias",
+    "href": "lectures/20_vision_transformers.html#cnn-vs.-vit-inductive-bias",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "CNN vs. ViT: Inductive Bias",
+    "text": "CNN vs. ViT: Inductive Bias\n\n\n\nInductive bias: assumptions built into a model. A CNN assumes locality (small kernels) and weight sharing; a ViT must learn them from data.\nWith less data the gap grows: on 1,000 images, CNN 83% vs. ViT 75%.\nShifted 2 pixels, the ViT drops to 59% (like the MLP); the CNN keeps 80%.\nLater ViTs build locality in. For example, in the Swin Transformer (2021) each patch attends only to the patches in a small window around it."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#vits-at-scale",
+    "href": "lectures/20_vision_transformers.html#vits-at-scale",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "ViTs at Scale",
+    "text": "ViTs at Scale\n\n\n\nMore data helps a ViT: pretrained on ImageNet alone (1.3 M images), a ViT is worse than a ResNet of similar size; on 14 M images it is comparable; on 300 M images it is better.\nBigger ViTs need more data: ViT-Large beats ViT-Base only with the larger datasets.\nDeiT (Data-efficient Image Transformer, 2021): strong augmentation and longer training make a ViT trained on ImageNet alone competitive.\nDeiT-tiny: 72.2% top-1 with 5.7 M parameters (ResNet-18: 69.8% with 11.7 M). Bottom: its top 3 classes on two photos."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#what-a-pretrained-vit-attends-to",
+    "href": "lectures/20_vision_transformers.html#what-a-pretrained-vit-attends-to",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "What a Pretrained ViT Attends To",
+    "text": "What a Pretrained ViT Attends To\n\n\n\nDeiT-tiny: 12 blocks, each with 3 heads (the attentions of multi-head attention). Maps: yellow square = one patch; red = its attention weights.\nBlock 7: a dog patch weighs mostly the dog, a cat patch the cat. Some early heads look only at neighboring patches; late heads look everywhere.\nAttention distance: a patch’s average distance to the patches it attends to (weighted by attention), relative to equal weights. Small: local; 1: everywhere.\nDeiT learned locality from 1.3 M images. The FashionMNIST ViT (50,000 images) stays near 1 in every head: no locality, which a CNN has built in."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#foundation-models-1",
+    "href": "lectures/20_vision_transformers.html#foundation-models-1",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Foundation Models",
+    "text": "Foundation Models\n\n\n\nFoundation model: one large model, pretrained once on huge data, then used for many tasks, usually without any training.\nHand labels are the bottleneck: they limit ImageNet to 1.3 M images.\nFoundation models can learn from data that needs no hand labels: images alone, or images with their captions from the web.\nWe can use foundation models for their features, naming what we want in text, or pointing at it."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#using-a-pretrained-model",
+    "href": "lectures/20_vision_transformers.html#using-a-pretrained-model",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Using a Pretrained Model",
+    "text": "Using a Pretrained Model\n\n\n\nHugging Face: a website that hosts thousands of pretrained models. Its transformers library downloads and runs them: pip install transformers.\nEvery model comes with a processor that prepares the input exactly as in training: resizing, normalizing, splitting text into tokens.\nThe weights download once and are cached on your computer.\n\n\n\nfrom transformers import AutoImageProcessor, AutoModel\n\nname = \"facebook/dino-vits8\"\nproc = AutoImageProcessor.from_pretrained(name)\nmodel = AutoModel.from_pretrained(name)\nout = model(**proc(images=image, return_tensors=\"pt\"))\n\n\n\n\nModel\nParameters\nTime per photo (our CPU)\n\n\n\n\nDeiT-tiny\n5.7 M\n0.02 s\n\n\nDINO ViT-S/8\n21.7 M\n0.17 s\n\n\nCLIP ViT-B/32\n151.3 M\n0.05 s\n\n\nSlimSAM\n9.7 M\n1.09 s\n\n\nSmolVLM (a VLM)\n256 M\n11 s per answer"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#dino-2021-a-vit-trained-without-labels",
+    "href": "lectures/20_vision_transformers.html#dino-2021-a-vit-trained-without-labels",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "DINO (2021): A ViT Trained Without Labels",
+    "text": "DINO (2021): A ViT Trained Without Labels\n\n\n\nDINO: a ViT trained on ImageNet’s 1.3 M images, without their labels.\nKey idea: a large crop shows most of the photo; a small crop shows only a part, such as the bird’s head. Both should give the same output, and different photos different outputs. So from a part, the network has to recognize the whole object.\nNobody told DINO what an object is."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#dino-features-matching-parts-across-photos",
+    "href": "lectures/20_vision_transformers.html#dino-features-matching-parts-across-photos",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "DINO Features: Matching Parts Across Photos",
+    "text": "DINO Features: Matching Parts Across Photos\n\n\n\nEvery output token of DINO is a feature vector for its patch: 384 numbers.\nThe same part gets similar features, even on a different horse, in black and white, or on a toy.\nRight: three points on the first horse, and the most similar patch in each other photo.\nUses: match parts across objects, find similar images, or serve as a ready-made backbone for a small head trained on your task."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#dino-full-code",
+    "href": "lectures/20_vision_transformers.html#dino-full-code",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "DINO: Full Code",
+    "text": "DINO: Full Code\n\n\n\nimport cv2\nimport matplotlib.pyplot as plt\nimport torch\nimport torch.nn.functional as F\nfrom transformers import AutoImageProcessor, ViTModel\n\n# 1. The model: a ViT-S with 8 x 8 patches, trained by DINO without labels.\nname = \"facebook/dino-vits8\"\nproc = AutoImageProcessor.from_pretrained(name)\nmodel = ViTModel.from_pretrained(name, dtype=torch.float32, add_pooling_layer=False,\n                                 attn_implementation=\"eager\").eval()\n\ndef read_rgb(path):\n    return cv2.cvtColor(cv2.imread(path), cv2.COLOR_BGR2RGB)\n\n# 2. One photo -&gt; 224 x 224 -&gt; 28 x 28 patches. Keep the attention weights of every block.\nimage = read_rgb(\"horse_1.jpg\")\nwith torch.no_grad():\n    out = model(**proc(images=image, return_tensors=\"pt\"), output_attentions=True)\n\n# 3. Attention map: the class token's attention to the 784 patches in the last block, averaged over heads.\natt = out.attentions[-1][0, :, 0, 1:].mean(0).reshape(28, 28).numpy()\n\n# 4. Patch features: one 384-number vector per patch (normalized, so a dot product = cosine similarity).\nfeat_a = F.normalize(out.last_hidden_state[0, 1:], dim=-1)          # 784 x 384\nwith torch.no_grad():\n    out_b = model(**proc(images=read_rgb(\"horse_2.jpg\"), return_tensors=\"pt\"))\nfeat_b = F.normalize(out_b.last_hidden_state[0, 1:], dim=-1)\n\n# 5. Matching: a patch of photo A (row, column) -&gt; the most similar patch of photo B.\nrow, col = 5, 17\nk = int((feat_b @ feat_a[row * 28 + col]).argmax())\nrow_b, col_b = divmod(k, 28)\n\nfig, ax = plt.subplots(1, 3, figsize=(15, 5))\nax[0].imshow(att, cmap=\"inferno\")\nax[1].imshow(cv2.resize(image, (224, 224)))\nax[1].plot(col * 8 + 4, row * 8 + 4, \"r*\", ms=20)\nax[2].imshow(cv2.resize(read_rgb(\"horse_2.jpg\"), (224, 224)))\nax[2].plot(col_b * 8 + 4, row_b * 8 + 4, \"ro\", ms=15)\nplt.show()"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#clip-2021-images-and-text-in-one-space",
+    "href": "lectures/20_vision_transformers.html#clip-2021-images-and-text-in-one-space",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "CLIP (2021): Images and Text in One Space",
+    "text": "CLIP (2021): Images and Text in One Space\n\n\n\nCLIP: an image encoder (a ViT) and a text encoder (a transformer on word tokens). Each turns its input into 512 numbers.\nTrained on 400 M web photos with their captions: a photo’s vector should be most similar to its own caption’s vector, and less similar to every other caption.\nSimilarity: the cosine of the angle between the two vectors."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#zero-shot-classification-and-search",
+    "href": "lectures/20_vision_transformers.html#zero-shot-classification-and-search",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Zero-Shot Classification and Search",
+    "text": "Zero-Shot Classification and Search\n\n\n\nZero-shot classification: classify with no training images. Write each class as text (“a photo of a dog”); the most similar text wins.\nSearch: the same similarity, the other way around. A text query finds the most similar photos."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#what-clip-gets-wrong",
+    "href": "lectures/20_vision_transformers.html#what-clip-gets-wrong",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "What CLIP Gets Wrong",
+    "text": "What CLIP Gets Wrong\n\n\n\nReading beats seeing: text in a photo often matches its caption, so CLIP learned to read. A paper label saying “iPod” turns the apple into an iPod: a typographic attack.\nCounting: captions rarely say how many. “A photo of N taxis” gets nearly the same score for every N.\nWhere: one vector per image says what is in it, not where.\nIt learns the biases of web captions."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#clip-full-code",
+    "href": "lectures/20_vision_transformers.html#clip-full-code",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "CLIP: Full Code",
+    "text": "CLIP: Full Code\n\n\n\nfrom pathlib import Path\n\nimport cv2\nimport torch\nimport torch.nn.functional as F\nfrom transformers import CLIPModel, CLIPProcessor\n\nname = \"openai/clip-vit-base-patch32\"\nmodel = CLIPModel.from_pretrained(name).eval()\nproc = CLIPProcessor.from_pretrained(name)\n\ndef read_rgb(path):\n    return cv2.cvtColor(cv2.imread(str(path)), cv2.COLOR_BGR2RGB)\n\n# 1. Zero-shot classification: any class names, written as text.\nlabels = [\"a dog\", \"a cat\", \"a bird\", \"a robot\", \"a bicycle\", \"a mountain\"]\ntexts = [f\"a photo of {c}\" for c in labels]\nimage = read_rgb(\"bird.jpg\")\nwith torch.no_grad():\n    out = model(**proc(text=texts, images=image, return_tensors=\"pt\", padding=True))\nprobs = out.logits_per_image.softmax(-1)[0]           # 100 x cosine similarity -&gt; softmax\nfor c, p in sorted(zip(labels, probs.tolist()), key=lambda t: -t[1]):\n    print(f\"{c:12s} {100 * p:5.1f}%\")\n\n# 2. Search: encode every photo in a folder once, then compare with a text query.\nfiles = sorted(Path(\"photos\").glob(\"*.jpg\"))\nwith torch.no_grad():\n    img_vec = model.get_image_features(**proc(images=[read_rgb(f) for f in files],\n                                              return_tensors=\"pt\")).pooler_output\n    txt_vec = model.get_text_features(**proc(text=[\"a famous city\"], return_tensors=\"pt\",\n                                             padding=True)).pooler_output\nsim = F.normalize(txt_vec, dim=-1) @ F.normalize(img_vec, dim=-1).T   # cosine similarities\nfor s, i in zip(*sim[0].topk(3)):\n    print(files[i].name, f\"{s:.2f}\")"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#segment-anything-model-sam-2023",
+    "href": "lectures/20_vision_transformers.html#segment-anything-model-sam-2023",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Segment Anything Model (SAM, 2023)",
+    "text": "Segment Anything Model (SAM, 2023)\n\n\n\nSAM: give it a prompt, a click or a box, and it returns the mask of the object there. Any object; no class names.\nKey idea: trained on masks with no class names, SAM learns what makes a region one object (edges, color, texture), not what it is called. The prompt says where.\nA click is ambiguous: the note, or the notebook? SAM returns 3 masks, each with a predicted quality score.\nTrained on 1.1 B masks in 11 M images. SlimSAM is a compressed version of SAM.\nUses: detector boxes → masks (instance segmentation, no mask training); one-click mask labeling; photo editing."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#sam-full-code",
+    "href": "lectures/20_vision_transformers.html#sam-full-code",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "SAM: Full Code",
+    "text": "SAM: Full Code\n\n\n\nimport cv2\nimport matplotlib.pyplot as plt\nimport torch\nfrom transformers import SamModel, SamProcessor\n\nname = \"Zigeng/SlimSAM-uniform-77\"                  # or the full SAM: \"facebook/sam-vit-base\"\nmodel = SamModel.from_pretrained(name).eval()\nproc = SamProcessor.from_pretrained(name)\n\nimage = cv2.cvtColor(cv2.imread(\"sam_2.jpg\"), cv2.COLOR_BGR2RGB)\n\n# 1. The image encoder: once per photo (a few seconds on a CPU).\nwith torch.no_grad():\n    emb = model.get_image_embeddings(proc(images=image, return_tensors=\"pt\")[\"pixel_values\"])\n\n# 2. The mask decoder: once per prompt (fast). A click (x, y) gives 3 masks; a box (x0, y0, x1, y1) gives 1.\ndef segment(points=None, box=None):\n    kw = {\"input_points\": [[[points]]]} if points else {\"input_boxes\": [[box]]}\n    p = proc(images=image, return_tensors=\"pt\", **kw)\n    with torch.no_grad():\n        out = model(image_embeddings=emb, input_points=p.get(\"input_points\"),\n                    input_boxes=p.get(\"input_boxes\"), multimask_output=box is None)\n    masks = proc.image_processor.post_process_masks(out.pred_masks, p[\"original_sizes\"],\n                                                    p[\"reshaped_input_sizes\"])[0][0]\n    scores = out.iou_scores[0, 0]\n    return masks[scores.argmax()].numpy()          # the best-scored mask (H x W, True / False)\n\nhammer = segment(points=[450, 870])\nclamp = segment(box=[1300, 860, 1920, 1170])\n\nplt.imshow(image)\nplt.imshow(hammer, alpha=.5 * hammer, cmap=\"Reds\")\nplt.imshow(clamp, alpha=.5 * clamp, cmap=\"Blues\")\nplt.show()"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#vit-clip-and-vlm-whats-the-difference",
+    "href": "lectures/20_vision_transformers.html#vit-clip-and-vlm-whats-the-difference",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "ViT, CLIP and VLM: What’s the Difference?",
+    "text": "ViT, CLIP and VLM: What’s the Difference?\n\n\n\nViT: an architecture. Image → features, and with a head, a class. DeiT, DINO, CLIP’s image encoder and SAM’s image encoder are all ViTs.\nCLIP: two encoders. Image and text → how well they match. It can compare, but it can’t write.\nVLM (vision–language model): image and question → an answer, written in text. A vision encoder (often CLIP’s ViT) feeds a language model, a decoder that writes one token at a time."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#visionlanguage-models",
+    "href": "lectures/20_vision_transformers.html#visionlanguage-models",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Vision–Language Models",
+    "text": "Vision–Language Models\n\n\n\nThe vision encoder turns the photo into image tokens. The language model reads them, followed by the question’s word tokens, and writes the answer one token at a time, as a decoder does.\nTrained on images with captions, then on questions with answers.\nHallucination: a fluent, confident answer that is wrong. The people hold rocks, not food."
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#vlm-full-code",
+    "href": "lectures/20_vision_transformers.html#vlm-full-code",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "VLM: Full Code",
+    "text": "VLM: Full Code\n\n\n\nfrom PIL import Image\nimport torch\nfrom transformers import AutoModelForImageTextToText, AutoProcessor\n\nname = \"HuggingFaceTB/SmolVLM-256M-Instruct\"      # about 1 GB to download\nmodel = AutoModelForImageTextToText.from_pretrained(name).eval()\nproc = AutoProcessor.from_pretrained(name)\n\nimage = Image.open(\"dog-cat.jpg\").convert(\"RGB\")\n\ndef ask(question, max_words=60):\n    # A chat message: the image, then the question. The model writes the answer one token at a time.\n    msgs = [{\"role\": \"user\", \"content\": [{\"type\": \"image\"}, {\"type\": \"text\", \"text\": question}]}]\n    x = proc(text=proc.apply_chat_template(msgs, add_generation_prompt=True), images=[image],\n             return_tensors=\"pt\")\n    with torch.no_grad():\n        ids = model.generate(**x, max_new_tokens=max_words, do_sample=False)\n    return proc.batch_decode(ids[:, x[\"input_ids\"].shape[1]:], skip_special_tokens=True)[0].strip()\n\nprint(ask(\"Describe this image in one sentence.\"))\nprint(ask(\"How many animals are in this image?\"))\nprint(ask(\"What is the cat doing?\"))"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#choosing-a-foundation-model",
+    "href": "lectures/20_vision_transformers.html#choosing-a-foundation-model",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Choosing a Foundation Model",
+    "text": "Choosing a Foundation Model\n\n\n\n\n\n\n\n\n\nTask\nModel\nWhy\nLimits\n\n\n\n\nFeatures for your own classifier, finding similar images or parts\nDINO\nStrong features from images alone, per image and per patch\nA small head must still be trained for your classes\n\n\nClassify by name, search photos with text\nCLIP\nAny class name, no training images\nCan’t count or locate; fooled by text in the image\n\n\nMasks of objects\nSAM\nAny object, from a click or a box\nNo class names: pair it with a detector or CLIP\n\n\nOpen questions about an image\nVLM\nAnswers in plain language\nSlow; can hallucinate\n\n\nFixed classes, many labeled images\nFine-tune a CNN or ViT\nBest accuracy for those classes\nNeeds labels and training"
+  },
+  {
+    "objectID": "lectures/20_vision_transformers.html#key-takeaways",
+    "href": "lectures/20_vision_transformers.html#key-takeaways",
+    "title": "Lecture 20 — Attention, Vision Transformers, and Foundation Models",
+    "section": "Key Takeaways",
+    "text": "Key Takeaways\n\nAttention mixes all tokens, with weights computed from their content; a convolution uses fixed, local weights.\nSelf-attention: \\(\\text{softmax}\\!\\left(QK^T/\\sqrt{d}\\right) V\\). Multi-head attention compares tokens in several ways; position embeddings say where each patch is.\nEncoder block: layer norm, attention and an MLP, with residual connections. Blocks stack.\nViT: patches → tokens + class token + positions → encoder blocks → a head on the class token.\nLess inductive bias than a CNN: a ViT loses on small data, and matches or beats CNNs when pretrained on enough data.\nFoundation models: pretrained once on huge data, often without hand labels, then used as they are.\nDINO: crops of one photo must agree. Its attention finds objects; its features match parts.\nCLIP: images and text in one space: zero-shot classification and search. Fooled by text; can’t count.\nSAM: a click or a box gives the mask of any object. With a detector’s boxes: instance segmentation.\nVLM: a vision encoder and a language model that writes answers in text. It can hallucinate."
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#the-semester-at-a-glance",
+    "href": "lectures/22_course_recap.html#the-semester-at-a-glance",
+    "title": "Lecture 22 — Course Recap",
+    "section": "The Semester at a Glance",
+    "text": "The Semester at a Glance"
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#images-and-image-processing",
+    "href": "lectures/22_course_recap.html#images-and-image-processing",
+    "title": "Lecture 22 — Course Recap",
+    "section": "Images and Image Processing",
+    "text": "Images and Image Processing\n\n\n\nImage: a 2D signal, sampled on a pixel grid and quantized in intensity.\nFiltering: a weighted sum over each pixel’s neighborhood; it smooths, sharpens, and matches templates.\nPyramids and Fourier: look at an image across scales and frequencies; smooth before downsampling to avoid aliasing.\nEdges: large image gradients; Canny adds smoothing, non-maximum suppression, and hysteresis."
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#features-color-and-motion",
+    "href": "lectures/22_course_recap.html#features-color-and-motion",
+    "title": "Lecture 22 — Course Recap",
+    "section": "Features, Color, and Motion",
+    "text": "Features, Color, and Motion\n\n\n\nFeature points: distinctive, repeatable points (Harris, SIFT) with descriptors that can be matched across images.\nHough transform: edge points vote for the lines and circles that pass through them.\nColor: color spaces such as HSV and Lab separate color from brightness.\nOptical flow: apparent motion between frames; Lucas–Kanade solves brightness constancy over a window."
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#d-geometry",
+    "href": "lectures/22_course_recap.html#d-geometry",
+    "title": "Lecture 22 — Course Recap",
+    "section": "3D Geometry",
+    "text": "3D Geometry\n\n\n\nCamera model: \\(\\mathbf{P} = \\mathbf{K}[\\mathbf{R}\\,|\\,\\mathbf{t}]\\) maps a 3D point to a pixel.\nCalibration: images of a known target give \\(\\mathbf{K}\\) and the lens distortion.\nTwo views: the epipolar constraint, RANSAC against bad matches, relative pose, and triangulation.\nStereo: rectify, then match along rows; depth is \\(Z = f\\,b\\,/\\,d\\)."
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#recognition-and-learning",
+    "href": "lectures/22_course_recap.html#recognition-and-learning",
+    "title": "Lecture 22 — Course Recap",
+    "section": "Recognition and Learning",
+    "text": "Recognition and Learning\n\n\n\nLearning from data: train, validate, test; KNN, PCA, and SVM.\nClassical detection: HOG + SVM over sliding windows; Haar cascades for faces.\nNeural networks: layers trained by gradient descent; CNNs share weights across the image.\nDetection and segmentation: one backbone, task-specific heads.\nTransformers: attention between patches; one pretrained foundation model, many tasks."
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#from-classical-to-modern",
+    "href": "lectures/22_course_recap.html#from-classical-to-modern",
+    "title": "Lecture 22 — Course Recap",
+    "section": "From Classical to Modern",
+    "text": "From Classical to Modern\n\n\n\nDeep networks did not throw away the classical ideas; they learn them from data.\nThe geometry is still needed: learned features feed the same pose, triangulation, and mapping steps."
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#you-can-now",
+    "href": "lectures/22_course_recap.html#you-can-now",
+    "title": "Lecture 22 — Course Recap",
+    "section": "You Can Now…",
+    "text": "You Can Now…\n\n\n\nExplain how images are formed, represented, and processed.\nFilter images, analyze them in the frequency domain, and detect edges, lines, and circles.\nDetect, describe, and match features, and track motion with optical flow.\nCalibrate a camera and recover 3D structure from two views and stereo.\nBuild classical and deep-learning methods for classification, detection, and segmentation.\nUse pretrained foundation models.\nDevelop and evaluate computer vision pipelines with Python, OpenCV, and PyTorch."
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#where-the-field-is-going",
+    "href": "lectures/22_course_recap.html#where-the-field-is-going",
+    "title": "Lecture 22 — Course Recap",
+    "section": "Where the Field Is Going",
+    "text": "Where the Field Is Going\n\n\n\nGenerative models: autoencoders, VAEs, GANs, and diffusion models that create new images.\n3D scene representations: neural radiance fields and Gaussian splatting.\nVideo: recognizing actions and tracking objects over time.\nSLAM and robotics: cameras that localize, map, and guide robots; embodied AI.\nVision–language models: models that see, read, and reason about images."
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#courses-to-take-next",
+    "href": "lectures/22_course_recap.html#courses-to-take-next",
+    "title": "Lecture 22 — Course Recap",
+    "section": "Courses to Take Next",
+    "text": "Courses to Take Next\n\n\n\n\n\n\n\nArea\nCourse\n\n\n\n\nMachine learning\nCSCI 470 Introduction to Machine Learning\n\n\n\nCSCI 476 / 576 Deep Learning\n\n\n\nCSCI 575 Advanced Machine Learning\n\n\nComputer vision\nCSCI 508 Advanced Topics in Perception and Computer Vision\n\n\n\nApplied Computer Vision for Engineering Systems (Prof. Minghan Li)\n\n\nRobotics\nCSCI 537 Robotic Mapping and Localization (Spring)\n\n\n\nCSCI 473 / 573 Robot Programming and Perception\n\n\n\nCSCI 534 Robot Planning and Manipulation\n\n\nGraphics and AR\nCSCI 441 Computer Graphics; CSCI 538 Augmented Reality"
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#keep-learning",
+    "href": "lectures/22_course_recap.html#keep-learning",
+    "title": "Lecture 22 — Course Recap",
+    "section": "Keep Learning",
+    "text": "Keep Learning\n\n\n\nCourse website: https://ariarobotics.github.io/cv/\nCourse repository: https://github.com/ariarobotics/cv\nTextbook: Szeliski, Computer Vision: Algorithms and Applications, free at https://szeliski.org/Book/\nDocumentation: OpenCV, PyTorch, and Hugging Face\nBest practice: build a small project with your own camera and images."
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#research-in-the-aria-lab",
+    "href": "lectures/22_course_recap.html#research-in-the-aria-lab",
+    "title": "Lecture 22 — Course Recap",
+    "section": "Research in the ARIA Lab",
+    "text": "Research in the ARIA Lab\n\n\n\nMission: robust algorithms for robotic perception and autonomy.\nResearch: 3D mapping, localization, and perception in challenging places such as underground mines.\nJoin us: projects for undergraduate and graduate students from CS, EE, ME, and related areas.\nhttps://www.ariarobotics.com/join-us"
+  },
+  {
+    "objectID": "lectures/22_course_recap.html#thank-you",
+    "href": "lectures/22_course_recap.html#thank-you",
+    "title": "Lecture 22 — Course Recap",
+    "section": "Thank You!",
+    "text": "Thank You!\n\n\nThank you for coming to class and for giving us your time and attention this semester.\nThank you to our TAs: Nathaniel Brazen, Praveen Krisna, and Ryan Hartzell.\n\nStay in touch: kaveh.fathian@mines.edu or fathian@ariarobotics.com"
   }
 ]

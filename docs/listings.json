@@ -32,7 +32,9 @@
       "/lectures/16_classical_detection.html",
       "/lectures/17_neural_networks.html",
       "/lectures/18_cnn.html",
-      "/lectures/19_detection_segmentation.html"
+      "/lectures/19_detection_segmentation.html",
+      "/lectures/20_vision_transformers.html",
+      "/lectures/22_course_recap.html"
     ]
   },
   {
