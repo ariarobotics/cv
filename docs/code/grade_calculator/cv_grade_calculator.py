@@ -55,6 +55,7 @@ EXAM_POINTS = 10.0  # points possible for each exam
 # Bonus points are added directly to the final grade.
 BONUS = [
     ("Bonus HW01", "Circular Speed Signs", 1.5),  # (id, title, points possible)
+    ("Bonus HW02", "Vision Transformers", 1.5),
 ]
 
 HW_WEIGHT = 60.0
