@@ -1,7 +1,12 @@
 name: Generate PDFs and Deploy Course Website
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      rebuild_all:
+        description: "Regenerate every lecture PDF (ignore the cached PDFs)"
+        type: boolean
+        default: false
 
   push:
     branches:
@@ -18,7 +23,7 @@ jobs:
   generate-pdfs:
     name: Generate lecture PDFs
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     permissions:
       contents: read
       pages: read
@@ -34,6 +39,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - name: Install DeckTape
+        run: npm install --global decktape
 
       - name: Verify lecture HTML files
         shell: bash
@@ -51,6 +59,16 @@ jobs:
           fi
 
           echo "Found ${#files[@]} lecture HTML file(s)."
+
+      # PDFs of the previous run. A lecture's PDF is regenerated only when its slides changed.
+      - name: Restore cached PDFs
+        if: ${{ !inputs.rebuild_all }}
+        uses: actions/cache/restore@v4
+        with:
+          path: pdf-cache
+          key: lecture-pdfs-${{ github.run_id }}
+          restore-keys: |
+            lecture-pdfs-
 
       - name: Start local website server
         shell: bash
@@ -75,29 +93,72 @@ jobs:
           exit 1
 
       - name: Generate lecture PDFs
+        id: pdfs
         shell: bash
         run: |
-          mkdir -p docs/lectures/pdf
+          mkdir -p docs/lectures/pdf pdf-cache
           shopt -s nullglob
+          : > /tmp/todo.txt
 
-          files=(docs/lectures/[0-9][0-9]_*.html)
+          # Fingerprint of each lecture: its HTML, its _files folder, and its assets folder.
+          # Lectures whose fingerprint matches the cached PDF are not regenerated.
+          names=()
+          for html in docs/lectures/[0-9][0-9]_*.html; do
+            name=$(basename "$html" .html)
+            names+=("$name")
+            dirs=()
+            for d in "docs/lectures/${name}_files" "docs/lectures/assets/${name}"; do
+              if [ -d "$d" ]; then dirs+=("$d"); fi
+            done
+            hash=$( { sha256sum "$html"
+                      if [ ${#dirs[@]} -gt 0 ]; then
+                        find "${dirs[@]}" -type f -print0 | sort -z | xargs -0 -r sha256sum
+                      fi; } | sha256sum | cut -d' ' -f1 )
+            if [ -f "pdf-cache/${name}.pdf" ] && [ "$(cat "pdf-cache/${name}.sha256" 2>/dev/null)" = "$hash" ]; then
+              echo "Unchanged, using the cached PDF: ${name}"
+            else
+              echo "${name} ${hash}" >> /tmp/todo.txt
+            fi
+          done
 
-          for html in "${files[@]}"; do
-            filename=$(basename "$html" .html)
-            output="docs/lectures/pdf/${filename}.pdf"
-            url="http://127.0.0.1:8000/lectures/${filename}.html"
+          # Remove cached PDFs of lectures that no longer exist.
+          for pdf in pdf-cache/*.pdf; do
+            name=$(basename "$pdf" .pdf)
+            if [[ ! " ${names[*]} " == *" ${name} "* ]]; then
+              rm -f "pdf-cache/${name}.pdf" "pdf-cache/${name}.sha256"
+            fi
+          done
 
-            echo "Generating ${output}"
-
-            npx --yes decktape reveal \
+          # Generate the changed lectures, three at a time.
+          render() {
+            echo "Generating ${1}.pdf"
+            decktape reveal \
               --chrome-arg=--no-sandbox \
               --size=1600x900 \
-              "$url" \
-              "$output"
+              "http://127.0.0.1:8000/lectures/${1}.html" \
+              "pdf-cache/${1}.pdf" \
+              && echo "$2" > "pdf-cache/${1}.sha256"
+          }
+          export -f render
+          echo "Lectures to generate: $(wc -l < /tmp/todo.txt)"
+          if [ -s /tmp/todo.txt ]; then
+            xargs -P 3 -L 1 bash -c 'render "$@"' _ < /tmp/todo.txt
+          fi
+          echo "generated=$(wc -l < /tmp/todo.txt)" >> "$GITHUB_OUTPUT"
+
+          for name in "${names[@]}"; do
+            cp "pdf-cache/${name}.pdf" docs/lectures/pdf/
           done
 
           echo "Generated PDFs:"
           find docs/lectures/pdf -maxdepth 1 -type f -name "*.pdf" -print
+
+      - name: Save PDFs for the next run
+        if: steps.pdfs.outputs.generated != '0'
+        uses: actions/cache/save@v4
+        with:
+          path: pdf-cache
+          key: lecture-pdfs-${{ github.run_id }}
 
       - name: Stop local website server
         if: always()
